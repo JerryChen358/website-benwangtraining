@@ -66,7 +66,7 @@ const CoachingPage = () => {
                 <li>$60 bi-weekly (Canadian Dollars)</li>
               </ul>
               <a
-                href="https://www.google.com/"
+                href="https://calendly.com/trdfxs/30min"
                 target="_blank"
                 rel="noreferrer"
                 className={buttonClass}
