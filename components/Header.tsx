@@ -42,6 +42,10 @@ export const Header = () => {
           />
         </Link>
 
+        <div className="flex-1 text-center text-white sm:hidden">
+          <h1 className="text-lg font-bold">Wang Training Systems</h1>
+        </div>
+
         {/* Hamburger (mobile only) */}
         <button
           className="text-white sm:hidden"
@@ -65,7 +69,7 @@ export const Header = () => {
             <li key={item.href}>
               <Link
                 href={item.href}
-                onClick={() => setMenuOpen(false)} // closes menu on mobile click
+                onClick={() => setMenuOpen(false)} // closes menu on click (mobile)
                 className="block rounded px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black sm:text-base"
                 aria-label={`Go to ${item.label}`}
               >
