@@ -28,7 +28,7 @@ const CoachingPage = () => {
   return (
     <div className="min-h-screen px-6 py-12">
       <div className="mx-auto max-w-6xl">
-        <h1 className="text-3xl font-semibold sm:text-4xl">Wang Lifting Systems</h1>
+        <h1 className="text-3xl font-semibold sm:text-4xl">Wang Training Systems</h1>
         <p className="mt-4 text-white/80">
           If you need one-on-one guidance, this is the place for you.
         </p>

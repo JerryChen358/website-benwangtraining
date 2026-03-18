@@ -36,19 +36,19 @@ const ContactPage = () => {
           <p className="text-sm font-medium text-white/80 sm:text-base">
             OUR EMAIL:{" "}
             <a
-              href="mailto:1234@gmail.com"
+              href="mailto:wangtrainingsystems@gmail.com"
               className="text-white underline hover:text-white/90 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black"
             >
-              1234@gmail.com
+              wangtrainingsystems@gmail.com
             </a>
           </p>
           <p className="text-sm font-medium text-white/80 sm:text-base">
             TELEPHONE:{" "}
             <a
-              href="tel:123213"
+              href="tel:647-829-2877"
               className="text-white underline hover:text-white/90 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black"
             >
-              123213
+              647-829-2877
             </a>
           </p>
         </section>

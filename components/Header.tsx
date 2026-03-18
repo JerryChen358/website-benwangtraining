@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -13,6 +14,8 @@ const NAV_ITEMS = [
 ] as const;
 
 export const Header = () => {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <header
       className="sticky top-0 z-50 border-b border-white/10 bg-black"
@@ -20,12 +23,13 @@ export const Header = () => {
       aria-label="Site header"
     >
       <nav
-        className="mx-auto flex max-w-7xl items-center justify-center gap-8 px-6 py-4"
+        className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4"
         aria-label="Main navigation"
       >
+        {/* Logo */}
         <Link
           href="/"
-          className="flex shrink-0 items-center focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black"
+          className="flex items-center focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black"
           aria-label="Go to home"
         >
           <Image
@@ -37,13 +41,32 @@ export const Header = () => {
             priority
           />
         </Link>
-        <ul className="ml-6 flex flex-wrap items-center gap-1 sm:gap-4">
+
+        {/* Hamburger (mobile only) */}
+        <button
+          className="text-white sm:hidden"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle menu"
+        >
+          ☰
+        </button>
+
+        {/* Navigation */}
+        <ul
+          className={`
+            ${
+              menuOpen ? "flex" : "hidden"
+            }
+            absolute left-0 top-full w-full flex-col bg-black px-6 py-4
+            sm:static sm:flex sm:w-auto sm:flex-row sm:items-center sm:gap-4 sm:bg-transparent sm:p-0
+          `}
+        >
           {NAV_ITEMS.map((item) => (
             <li key={item.href}>
               <Link
                 href={item.href}
+                onClick={() => setMenuOpen(false)} // closes menu on mobile click
                 className="block rounded px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black sm:text-base"
-                tabIndex={0}
                 aria-label={`Go to ${item.label}`}
               >
                 {item.label}
