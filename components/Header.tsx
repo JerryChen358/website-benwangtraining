@@ -33,11 +33,11 @@ export const Header = () => {
           aria-label="Go to home"
         >
           <Image
-            src="/logo.svg"
+            src="/vecteezy_golden-luxury-beauty-classic-letter-w-brand-icon_35880779.jpg"
             alt="Site logo"
-            width={48}
-            height={48}
-            className="h-10 w-10 object-contain sm:h-12 sm:w-12"
+            width={60}
+            height={60}
+            className="h-10 w-10 object-contain sm:h-12 sm:w-12 scale-150"
             priority
           />
         </Link>

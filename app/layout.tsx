@@ -4,8 +4,8 @@ import { Header } from "@/components/Header";
 import { ScrollToTop } from "@/components/ScrollToTop";
 
 export const metadata: Metadata = {
-  title: "Website",
-  description: "Main page, Coaching, Programs, Custom programs",
+  title: "Wang Training Systems",
+  description: " - High Coaching & Programming",
 };
 
 export default function RootLayout({
