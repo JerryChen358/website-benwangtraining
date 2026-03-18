@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation"; 
 
 const NAV_ITEMS = [
   { href: "/", label: "Home" },
@@ -15,7 +16,8 @@ const NAV_ITEMS = [
 
 export const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
-
+  const pathname = usePathname();
+  const isHome = pathname === "/";
   return (
     <header
       className="sticky top-0 z-50 border-b border-white/10 bg-black"
@@ -45,7 +47,12 @@ export const Header = () => {
         <div className="flex-1 text-center text-white sm:hidden">
           <h1 className="text-lg font-bold">Wang Training Systems</h1>
         </div>
-
+      
+        {!isHome && (
+          <div className="flex-1 text-center text-white font-bold text-lg sm:text-xl">
+            Wang Training Systems
+          </div>
+)}
         {/* Hamburger (mobile only) */}
         <button
           className="text-white sm:hidden"

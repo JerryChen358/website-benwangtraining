@@ -7,13 +7,13 @@ const MainPage = () => {
         <section className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <div className="max-w-3xl">
             <h1 className="hidden sm:block text-3xl font-semibold sm:text-4xl">Wang Training Systems</h1>
-            <p className="mt-0 sm:mt-2 text-base sm:text-xl font-serif text-white/100">
+            <p className="mt-0 sm:mt-2 text-base sm:text-lg font-serif text-white/100">
               We provide quality coaching, programming, exercise and nutrition advice.
             </p>
           </div>
           <Link
             href="/contact"
-            className="shrink-0 rounded bg-white px-6 py-3 text-sm font-medium text-black transition-colors hover:bg-white/90 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black sm:text-base"
+            className="w-auto shrink-0 rounded bg-white px-6 py-3 text-sm font-medium text-black transition-colors hover:bg-white/90 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black sm:text-base"
             tabIndex={0}
             aria-label="Go to contact page"
           >

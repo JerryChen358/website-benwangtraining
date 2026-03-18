@@ -28,7 +28,7 @@ const CoachingPage = () => {
   return (
     <div className="min-h-screen px-6 py-12">
       <div className="mx-auto max-w-6xl">
-        <h1 className="text-3xl font-semibold sm:text-4xl">Wang Training Systems</h1>
+        <h1 className="text-3xl font-semibold sm:text-3xl">Your genetics set the blueprint; we uncover your potential.</h1>
         <p className="mt-4 text-white/80">
           If you need one-on-one guidance, this is the place for you.
         </p>
@@ -60,7 +60,7 @@ const CoachingPage = () => {
                 <li>We will then write a custom training program</li>
                 <li>If we deem it necessary, we will provide a nutrition plan</li>
                 <li>
-                  Weekly video calls to discuss progress, answer questions, and make adjustments
+                  Periodic video calls to discuss progress, answer questions, and make adjustments
                 </li>
                 <li>Direct communication through WhatsApp</li>
                 <li>$60 bi-weekly (Canadian Dollars)</li>
@@ -73,7 +73,7 @@ const CoachingPage = () => {
                 tabIndex={0}
                 aria-label="Open consultation link in a new tab"
               >
-                Consultation
+                Book Consultation
               </a>
             </div>
           </article>
@@ -95,21 +95,20 @@ const CoachingPage = () => {
               </div>
             </div>
             <div className="space-y-4 text-white/90">
-              <h2 className="text-xl font-semibold">Structured, progressive training</h2>
+              <h2 className="text-xl font-semibold">Why choose Wang Training Systems?</h2>
+              <p className="text-sm leading-relaxed sm:text-base">
+              <p className="font-semibold">-To increase powerlifting total,</p>
+              <p className="font-semibold">-To build sport-specific strength and endurance,</p>
+              <p className="font-semibold">-To optimise body composition through nutrition and training,</p>
+              <p className="font-semibold">-To increase muscle mass,</p>
+              <p className="font-semibold">-To achieve a "better" physique.</p>
+              </p>
               <p className="text-sm leading-relaxed sm:text-base">
                 Individual coaching is the most effective way to improve. With our expertise in helping lifters, we can guarantee
                 guidance in the right direction. We will identify what you expect out of training, 
-                and lead you accordingly. No factor escapes our consideration: work, lifestyle, genetics, injuries, experience, and more. 
-
+                and lead you accordingly. 
               </p>
-              <Link
-                href="/contact"
-                className={buttonClass}
-                tabIndex={0}
-                aria-label="Go to contact page"
-              >
-                Contact
-              </Link>
+              
               <h2 className="text-xl font-semibold">Think you'll be fine on your own?</h2>
               <button
                 type="button"
