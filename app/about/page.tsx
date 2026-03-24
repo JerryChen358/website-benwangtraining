@@ -34,32 +34,33 @@ const AboutPage = () => {
           <figure>
             <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-white/10 bg-black">
               <Image
-                src="/Jerry.png"
-                alt="Jerry"
+                src="/ben.jpg"
+                alt="Ben"
                 fill
                 className="object-cover"
                 sizes="(max-width: 640px) 100vw, 50vw"
               />
             </div>
             <figcaption className="mt-2 text-base text-white/60 font-sans text-center">
-              Ben – Head Coach
+              Ben Wang NASM CPT - Head Coach
             </figcaption>
           </figure>
 
-          <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-white/10 bg-black">
-            <figure>
-            <Image
-              src="/another.png"
-              alt="Another"
-              fill
-              className="object-cover"
-              sizes="(max-width: 640px) 100vw, 50vw"
-            />
+          <figure>
+            <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-white/10 bg-black">
+              <Image
+                src="/vlcsnap-2025-04-21-22h10m13s009 - Copy.png"
+                alt="Another"
+                fill
+                className="object-cover"
+                sizes="(max-width: 640px) 100vw, 50vw"
+              />
+            </div>
             <figcaption className="mt-2 text-base text-white/60 font-sans text-center">
-              Jerry – Strength Advisor
+              Jerry - Performance Consultant
             </figcaption>
-            </figure>
-          </div>
+          </figure>
+          
           {/* Third picture (optional): uncomment and set src to your image path
           <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-white/10 bg-black">
             <Image
