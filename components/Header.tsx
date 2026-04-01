@@ -44,12 +44,9 @@ export const Header = () => {
           />
         </Link>
 
-        {isHome && (
-          <div className="flex-1 text-center text-white sm:hidden">
-            <h1 className="text-lg font-bold">Wang Training Systems</h1>
-          </div>
-        )}
-      
+        <div className="flex-1 text-center text-white sm:hidden">
+          <h1 className="text-lg font-bold">Wang Training Systems</h1>
+        </div>
         {!isHome && (
           <div className="hidden sm:flex flex-1 justify-center text-white font-bold text-lg sm:text-xl">
             Wang Training Systems
