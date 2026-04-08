@@ -4,7 +4,7 @@ const CustomProgramsPage = () => {
       title: "Type 1: Single Power Lift | $60",
       description:
         "Squat, bench press, deadlift, or strict press. For anyone needing personalised programming for a specific lift. Programs are spreadsheets with modifable cells for unlimited repeatability.",
-      image: "/public/vlcsnap-2026-04-07-21h29m55s261.png",
+      image: "/vlcsnap-2026-04-07-21h29m55s261.png",
     },
     {
       title: "Type 2: Customized Program",

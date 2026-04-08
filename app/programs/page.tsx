@@ -1,10 +1,10 @@
 import Image from "next/image";
 
 const PROGRAM_ITEMS = [
-  { id: 1, title: "Program One" },
-  { id: 2, title: "Program Two" },
-  { id: 3, title: "Program Three" },
-  { id: 4, title: "Program Four" },
+  { id: 1, title: "Program One", image: "/ben1.png" },
+  { id: 2, title: "Program Two", image: "/ben2.png" },
+  { id: 3, title: "Program Three", image: "/ben3.png" },
+  { id: 4, title: "Program Four", image: "/ben4.png" },
 ] as const;
 
 const ProgramsPage = () => {
@@ -12,9 +12,7 @@ const ProgramsPage = () => {
     <div className="min-h-screen px-6 py-12">
       <div className="mx-auto max-w-6xl">
         <h1 className="text-3xl font-semibold sm:text-4xl">Programs</h1>
-        <p className="mt-4 text-white/80">
-          
-        </p>
+        <p className="mt-4 text-white/80"></p>
 
         <section className="mt-8 rounded-lg border border-white/10 bg-black/40 px-4 py-6 sm:px-6">
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
@@ -24,18 +22,13 @@ const ProgramsPage = () => {
                 className="flex flex-col gap-3 rounded-lg border border-white/10 bg-black/60 p-4"
               >
                 <div className="relative aspect-square w-full overflow-hidden rounded-md border border-white/10 bg-white/5">
-                  {
                   <Image
-                    src="/ben1.png"
+                    src={program.image}  
                     alt={program.title}
                     fill
                     className="object-cover"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />
-                  }
-                  <div className="flex h-full w-full items-center justify-center text-xs uppercase tracking-wide text-white/40">
-                    Image placeholder
-                  </div>
                 </div>
 
                 <div>
