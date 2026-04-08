@@ -3,7 +3,7 @@ const CustomProgramsPage = () => {
     {
       title: "Type 1: Single Power Lift | $60",
       description:
-        "Squat, bench press, deadlift, or strict press. For anyone needing personalised programming for a specific lift. Programs are spreadsheets with modifable cells for unlimited repeatability.",
+        "Squat, bench press, deadlift, or strict press. For anyone needing personalised programming for a specific lift. Programs are spreadsheets with modifiable cells for unlimited repeatability.",
       image: "/vlcsnap-2026-04-07-21h29m55s261.png",
     },
     {
@@ -16,7 +16,7 @@ const CustomProgramsPage = () => {
       title: "Type 3: Total Coaching",
       description:
         "",
-      image: "/images/program3.jpg",
+      image: "/vlcsnap-2025-11-11-12h09m43s165.png",
     },
   ];
 
@@ -32,8 +32,7 @@ const CustomProgramsPage = () => {
         <div className="space-y-4 text-white/90">
           <p>
             Some trainees require a more tailored approach to meet their
-            specific needs. No matter which option you choose, here's what you
-            can expect: a 15-60 minute video call, where we learn about your
+            specific needs. No matter which option you choose, we will have a 15-60 minute video call, where we learn about your
             goals, current training, and any other relevant information. We will
             provide a full training program, and be available to answer any
             questions.
