@@ -1,10 +1,10 @@
 const CustomProgramsPage = () => {
   const programs = [
     {
-      title: "Type 1: General Program",
+      title: "Type 1: Single Power Lift | $60",
       description:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum euismod, nisl sit amet consectetur fermentum, nisl nunc consequat nisi, euismod aliquam nisl nunc eu nisl.",
-      image: "/images/program1.jpg",
+        "Squat, bench press, deadlift, or strict press. For anyone needing personalised programming for a specific lift. Programs are spreadsheets with modifable cells for unlimited repeatability.",
+      image: "/public/vlcsnap-2026-04-07-21h29m55s261.png",
     },
     {
       title: "Type 2: Customized Program",
@@ -13,9 +13,9 @@ const CustomProgramsPage = () => {
       image: "/images/program2.jpg",
     },
     {
-      title: "Type 3: Elite Coaching",
+      title: "Type 3: Total Coaching",
       description:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed dignissim, velit at convallis gravida, mauris lorem suscipit orci.",
+        "",
       image: "/images/program3.jpg",
     },
   ];
