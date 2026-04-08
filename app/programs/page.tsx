@@ -13,8 +13,7 @@ const ProgramsPage = () => {
       <div className="mx-auto max-w-6xl">
         <h1 className="text-3xl font-semibold sm:text-4xl">Programs</h1>
         <p className="mt-4 text-white/80">
-          Explore our range of training options tailored to different goals and
-          experience levels.
+          
         </p>
 
         <section className="mt-8 rounded-lg border border-white/10 bg-black/40 px-4 py-6 sm:px-6">
