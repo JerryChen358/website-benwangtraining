@@ -31,89 +31,98 @@ const CoachingPage = () => {
         <h1 className="text-3xl font-semibold sm:text-3xl">Your genetics set the blueprint; we uncover your potential.</h1>
 
         <section className="mt-10 space-y-10">
-          {/* Block 1: image + text */}
-          <article className="flex flex-col gap-6 sm:flex-row sm:items-start">
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-lg border border-white/10 bg-white/5 sm:max-w-sm">
-              
-              <Image
-                src="/vlcsnap-2026-04-10-00h38m20s772.png"
-                alt="Ben Wang"
-                fill
-                className="object-cover"
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-              />
-              
-              <div className="flex h-full w-full items-center justify-center text-xs uppercase tracking-wide text-white/40">
-                Ben Wang
-              </div>
-            </div>
-            <div className="space-y-4 text-white/90">
-              <h2 className="text-2xl font-semibold">Coaching Package</h2>
-              <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:space-y-3 sm:text-base">
-                <li>Free 45 minute consultation</li>
-                <li>We will write a custom training program</li>
-                <li>If we deem it necessary, we will provide a nutrition plan</li>
-                <li>
-                  Periodic video calls to discuss progress, answer questions, and make adjustments
-                </li>
-                <li>Direct communication through WhatsApp</li>
-                <li>$60 bi-weekly (Canadian Dollars)</li>
-              </ul>
-              <a
-                href="https://calendly.com/trdfxs/30min"
-                target="_blank"
-                rel="noreferrer"
-                className={buttonClass}
-                tabIndex={0}
-                aria-label="Open consultation link in a new tab"
-              >
-                Book Consultation
-              </a>
-            </div>
-          </article>
+        <div className="min-h-screen px-6 py-12">
+  <div className="mx-auto max-w-6xl">
+    <h1 className="text-3xl font-semibold sm:text-3xl">
+      Your genetics set the blueprint; we uncover your potential.
+    </h1>
 
-          {/* Block 2: image + text */}
-          <article className="flex flex-col items-center text-center gap-6">
-  
-            <div className="space-y-6 text-white/90 max-w-2xl w-full px-4">
-    
-              <h2 className="text-2xl font-semibold">
-                Why choose us?
-              </h2>
+    <section className="mt-10 space-y-12">
 
-              {/* Reasons list */}
-              <div className="space-y-2">
-                <p className="font-semibold">To increase powerlifting total</p>
-                <p className="font-semibold">To build sport-specific strength and endurance</p>
-                <p className="font-semibold">To optimise body composition through nutrition and training</p>
-                <p className="font-semibold">To increase muscle mass</p>
-                <p className="font-semibold">To achieve a "better" physique</p>
-              </div>
+      {/* Block 1: Why Choose */}
+      <article className="flex flex-col items-center text-center gap-6">
+        <div className="space-y-6 text-white/90 max-w-2xl w-full px-4">
+          
+          <h2 className="text-2xl font-semibold">
+            Why choose Wang Training Systems?
+          </h2>
 
-              {/* Paragraph with controlled wrapping */}
-              <p className="text-sm leading-relaxed sm:text-base">
-                Individual coaching is the most effective way to improve. With our expertise in helping lifters, we can guarantee
-                guidance in the right direction. We will identify what you expect out of training,
-                and lead you accordingly.
-              </p>
+          <div className="space-y-2">
+            <p className="font-semibold">To increase powerlifting total</p>
+            <p className="font-semibold">To build sport-specific strength and endurance</p>
+            <p className="font-semibold">To optimise body composition through nutrition and training</p>
+            <p className="font-semibold">To increase muscle mass</p>
+            <p className="font-semibold">To achieve a "better" physique</p>
+          </div>
 
-              <h2 className="text-2 xl font-semibold">
-                Think you'll be fine on your own?
-              </h2>
+          <p className="text-sm leading-relaxed sm:text-base">
+            Individual coaching is the most effective way to improve. With our expertise in helping lifters, we can guarantee
+            guidance in the right direction. We will identify what you expect out of training,
+            and lead you accordingly.
+          </p>
 
-              <button
-                type="button"
-                onClick={handleOpenProgramsModal}
-                className={buttonClass}
-                tabIndex={0}
-                aria-label="Open programs options"
-                aria-haspopup="dialog"
-              >
-                Programs
-              </button>
+          <h2 className="text-2xl font-semibold">
+            Think you'll be fine on your own?
+          </h2>
 
-            </div>
-          </article>
+          <button
+            type="button"
+            onClick={handleOpenProgramsModal}
+            className={buttonClass}
+            tabIndex={0}
+            aria-label="Open programs options"
+            aria-haspopup="dialog"
+          >
+            Programs
+          </button>
+
+        </div>
+      </article>
+
+      {/* Block 2: Coaching Package + Image */}
+      <article className="flex flex-col gap-6 sm:flex-row sm:items-start">
+        
+        {/* Left: Text */}
+        <div className="space-y-4 text-white/90 sm:w-1/2">
+          <h2 className="text-2xl font-semibold">Coaching Package</h2>
+          <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:space-y-3 sm:text-base">
+            <li>Free 45 minute consultation</li>
+            <li>We will write a custom training program</li>
+            <li>If we deem it necessary, we will provide a nutrition plan</li>
+            <li>
+              Periodic video calls to make adjustments, scheduled or requested
+            </li>
+            <li>Direct communication through WhatsApp</li>
+            <li>$60 bi-weekly (Canadian Dollars)</li>
+          </ul>
+
+          <a
+            href="https://calendly.com/trdfxs/30min"
+            target="_blank"
+            rel="noreferrer"
+            className={buttonClass}
+            tabIndex={0}
+            aria-label="Open consultation link in a new tab"
+          >
+            Book Consultation
+          </a>
+        </div>
+
+        {/* Right: Image */}
+        <div className="sm:w-1/2">
+          {/* Replace with your actual image */}
+          <img
+            src="/vlcsnap-2026-04-10-00h38m20s772.png"
+            alt="Coaching"
+            className="w-full h-auto rounded-2xl object-cover"
+          />
+        </div>
+
+      </article>
+
+    </section>
+  </div>
+</div>
         </section>
       </div>
 
