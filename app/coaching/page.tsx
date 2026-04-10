@@ -26,16 +26,14 @@ const CoachingPage = () => {
   );
 
   return (
-    <div className="min-h-screen px-6 py-12">
+    <div className="min-h-screen px-6 py-0">
       <div className="mx-auto max-w-6xl">
-        <h1 className="text-3xl font-semibold sm:text-3xl">Your genetics set the blueprint; we uncover your potential.</h1>
+       
 
         <section className="mt-10 space-y-10">
-        <div className="min-h-screen px-6 py-12">
+        <div className="min-h-screen px-6 py-0">
   <div className="mx-auto max-w-6xl">
-    <h1 className="text-3xl font-semibold sm:text-3xl">
-      Your genetics set the blueprint; we uncover your potential.
-    </h1>
+    
 
     <section className="mt-10 space-y-12">
 
@@ -109,16 +107,17 @@ const CoachingPage = () => {
         </div>
 
         {/* Right: Image */}
-        <div className="sm:w-1/2">
+        <div className="sm:w-1/2 h-96 overflow-hidden rounded-2xl">
           {/* Replace with your actual image */}
           <img
             src="/vlcsnap-2026-04-10-00h38m20s772.png"
             alt="Coaching"
-            className="w-full h-auto rounded-2xl object-cover"
+            className="w-full h-full object-cover object-[50%_57%]"
           />
         </div>
 
       </article>
+      <h1 className="text-3xl font-semibold sm:text-3xl text-center">Your genetics set the blueprint; we uncover your potential.</h1>
 
     </section>
   </div>
