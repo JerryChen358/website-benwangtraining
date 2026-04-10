@@ -34,17 +34,17 @@ const CoachingPage = () => {
           {/* Block 1: image + text */}
           <article className="flex flex-col gap-6 sm:flex-row sm:items-start">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-lg border border-white/10 bg-white/5 sm:max-w-sm">
-              {/* Picture support: uncomment and set src to your image path
+              
               <Image
-                src="/coaching-1.png"
-                alt="Coach working with an athlete"
+                src="/vlcsnap-2026-04-10-00h38m20s772.png"
+                alt="Ben Wang"
                 fill
                 className="object-cover"
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               />
-              */}
+              
               <div className="flex h-full w-full items-center justify-center text-xs uppercase tracking-wide text-white/40">
-                Image placeholder
+                Ben Wang
               </div>
             </div>
             <div className="space-y-4 text-white/90">
@@ -73,37 +73,34 @@ const CoachingPage = () => {
           </article>
 
           {/* Block 2: image + text */}
-          <article className="flex flex-col gap-6 sm:flex-row-reverse sm:items-start">
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-lg border border-white/10 bg-white/5 sm:max-w-sm">
-              {/* Picture support: uncomment and set src to your image path
-              <Image
-                src="/coaching-2.png"
-                alt="Athlete training with barbell"
-                fill
-                className="object-cover"
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-              />
-              */}
-              <div className="flex h-full w-full items-center justify-center text-xs uppercase tracking-wide text-white/40">
-                Image placeholder
+          <article className="flex flex-col items-center text-center gap-6">
+  
+            <div className="space-y-6 text-white/90 max-w-2xl w-full px-4">
+    
+              <h2 className="text-2xl font-semibold">
+                Why choose us?
+              </h2>
+
+              {/* Reasons list */}
+              <div className="space-y-2">
+                <p className="font-semibold">To increase powerlifting total</p>
+                <p className="font-semibold">To build sport-specific strength and endurance</p>
+                <p className="font-semibold">To optimise body composition through nutrition and training</p>
+                <p className="font-semibold">To increase muscle mass</p>
+                <p className="font-semibold">To achieve a "better" physique</p>
               </div>
-            </div>
-            <div className="space-y-4 text-white/90">
-              <h2 className="text-xl font-semibold">Why choose Wang Training Systems?</h2>
-              <p className="text-sm leading-relaxed sm:text-base">
-              <p className="font-semibold">To increase powerlifting total,</p>
-              <p className="font-semibold">To build sport-specific strength and endurance,</p>
-              <p className="font-semibold">To optimise body composition through nutrition and training,</p>
-              <p className="font-semibold">To increase muscle mass,</p>
-              <p className="font-semibold">To achieve a "better" physique.</p>
-              </p>
+
+              {/* Paragraph with controlled wrapping */}
               <p className="text-sm leading-relaxed sm:text-base">
                 Individual coaching is the most effective way to improve. With our expertise in helping lifters, we can guarantee
-                guidance in the right direction. We will identify what you expect out of training, 
-                and lead you accordingly. 
+                guidance in the right direction. We will identify what you expect out of training,
+                and lead you accordingly.
               </p>
-              
-              <h2 className="text-xl font-semibold">Think you'll be fine on your own?</h2>
+
+              <h2 className="text-2 xl font-semibold">
+                Think you'll be fine on your own?
+              </h2>
+
               <button
                 type="button"
                 onClick={handleOpenProgramsModal}
@@ -114,6 +111,7 @@ const CoachingPage = () => {
               >
                 Programs
               </button>
+
             </div>
           </article>
         </section>
