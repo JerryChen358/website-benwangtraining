@@ -49,7 +49,7 @@ const AboutPage = () => {
           <figure>
             <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-white/10 bg-black">
               <Image
-                src="/jerry5.png"
+                src="/Jerry5.png"
                 alt="Another"
                 fill
                 className="object-cover"
