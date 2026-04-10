@@ -29,9 +29,6 @@ const CoachingPage = () => {
     <div className="min-h-screen px-6 py-12">
       <div className="mx-auto max-w-6xl">
         <h1 className="text-3xl font-semibold sm:text-3xl">Your genetics set the blueprint; we uncover your potential.</h1>
-        <p className="mt-4 text-white/80">
-          If you need one-on-one guidance, this is the place for you.
-        </p>
 
         <section className="mt-10 space-y-10">
           {/* Block 1: image + text */}
@@ -51,13 +48,10 @@ const CoachingPage = () => {
               </div>
             </div>
             <div className="space-y-4 text-white/90">
-              <h2 className="text-xl font-semibold">Coaching Package</h2>
+              <h2 className="text-2xl font-semibold">Coaching Package</h2>
               <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:space-y-3 sm:text-base">
                 <li>Free 45 minute consultation</li>
-                <li>
-                  We will discuss your goals, current training, and any other relevant information
-                </li>
-                <li>We will then write a custom training program</li>
+                <li>We will write a custom training program</li>
                 <li>If we deem it necessary, we will provide a nutrition plan</li>
                 <li>
                   Periodic video calls to discuss progress, answer questions, and make adjustments
@@ -97,11 +91,11 @@ const CoachingPage = () => {
             <div className="space-y-4 text-white/90">
               <h2 className="text-xl font-semibold">Why choose Wang Training Systems?</h2>
               <p className="text-sm leading-relaxed sm:text-base">
-              <p className="font-semibold">-To increase powerlifting total,</p>
-              <p className="font-semibold">-To build sport-specific strength and endurance,</p>
-              <p className="font-semibold">-To optimise body composition through nutrition and training,</p>
-              <p className="font-semibold">-To increase muscle mass,</p>
-              <p className="font-semibold">-To achieve a "better" physique.</p>
+              <p className="font-semibold">To increase powerlifting total,</p>
+              <p className="font-semibold">To build sport-specific strength and endurance,</p>
+              <p className="font-semibold">To optimise body composition through nutrition and training,</p>
+              <p className="font-semibold">To increase muscle mass,</p>
+              <p className="font-semibold">To achieve a "better" physique.</p>
               </p>
               <p className="text-sm leading-relaxed sm:text-base">
                 Individual coaching is the most effective way to improve. With our expertise in helping lifters, we can guarantee
