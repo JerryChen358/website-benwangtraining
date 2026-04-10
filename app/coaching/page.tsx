@@ -117,7 +117,7 @@ const CoachingPage = () => {
         </div>
 
       </article>
-      <h1 className="text-3xl font-semibold sm:text-3xl text-center">Your genetics set the blueprint; we uncover your potential.</h1>
+      <h1 className="text-3xl font-semibold sm:text-3xl text-center mb-6">Your genetics set the blueprint; we uncover your potential.</h1>
 
     </section>
   </div>
