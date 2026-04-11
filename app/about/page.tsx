@@ -19,7 +19,7 @@ const AboutPage = () => {
   return (
     <div className="min-h-screen px-6 py-12">
       <div className="mx-auto max-w-6xl">
-        <h1 className="mb-8 text-base font-['Times_New_Roman'] [font-variant:small-caps] sm:text-4xl">Who is ben wang?</h1>
+        <h1 className="mb-8 text-3xl sm:text-4xl font-['Times_New_Roman'] [font-variant:small-caps]">Who is ben wang?</h1>
 
         <div className="mb-12 space-y-8">
           <p className="text-base text-white/90">
@@ -74,7 +74,7 @@ const AboutPage = () => {
           */}
         </div>
         <div className="mt-12 space-y-3">
-          <h2 className="mb-8 text-base font-['Times_New_Roman'] [font-variant:small-caps] sm:text-4xl">Our training philosophy</h2>
+          <h2 className="mb-8 text-3xl sm:text-4xl font-['Times_New_Roman'] [font-variant:small-caps]">Our training philosophy</h2>
           <h2 className="mb-4 text-base font-['Times_New_Roman'] [font-variant:small-caps] sm:text-2xl">HYPERTROPHY AND CARDIO</h2>
           <p className=" text-base text-white/85">
             We focus on both long-term and short-term development. Each program is not only designed to produce 
