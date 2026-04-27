@@ -1,0 +1,30 @@
+import { Resend } from "resend";
+
+const resend = new Resend("re_dBFBx92Y_Je83vcb1ktGDQoqDYVvGwwHq");
+
+export async function POST(req: Request) {
+  try {
+    const { name, email, subject, message } = await req.json();
+
+    const { data, error } = await resend.emails.send({
+        from: "Contact Form <onboarding@resend.dev>",
+        to: ["contact@wangtraining.com"],
+        subject: subject || "New Contact Form Message",
+        html: `
+          <p><strong>Name:</strong> ${name}</p>
+          <p><strong>Email:</strong> ${email}</p>
+          <p><strong>Message:</strong></p>
+          <p>${message}</p>
+        `,
+      });
+  
+      if (error) {
+        console.error(error);
+        return Response.json({ error: "Email failed to send" }, { status: 500 });
+      }
+  
+      return Response.json({ success: true });
+    } catch (err) {
+      return Response.json({ error: "Invalid request" }, { status: 400 });
+    }
+  }

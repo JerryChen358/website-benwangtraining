@@ -37,8 +37,8 @@ export const Header = () => {
           <Image
             src="/vecteezy_golden-luxury-beauty-classic-letter-w-brand-icon_35880779.jpg"
             alt="Site logo"
-            width={60}
-            height={60}
+            width={70}
+            height={70}
             className="h-10 w-10 object-contain sm:h-12 sm:w-12 scale-150"
             priority
           />
