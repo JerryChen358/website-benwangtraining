@@ -7,8 +7,8 @@ export async function POST(req: Request) {
     const { name, email, subject, message } = await req.json();
 
     const { data, error } = await resend.emails.send({
-        from: "Contact Form <onboarding@resend.dev>",
-        to: ["contact@wangtraining.com"],
+        from: "Contact Form <contact@wangtraining.com>",
+        to: ["wangtrainingsystems@gmail.com"],
         subject: subject || "New Contact Form Message",
         html: `
           <p><strong>Name:</strong> ${name}</p>
