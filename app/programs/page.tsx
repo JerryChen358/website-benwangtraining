@@ -1,13 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import { LifterImageCarousel } from "./lifter-image-carousel";
 import { PROGRAM_ITEMS } from "./program-data";
 
 const ProgramsPage = () => {
   return (
     <div className="min-h-screen px-6 py-12">
       <div className="mx-auto max-w-6xl">
-        <h1 className="text-3xl font-semibold sm:text-4xl">Programs</h1>
+        <h1 className="text-3xl font-semibold sm:text-4xl">This site is under construction.</h1>
         <p className="mt-4 text-white/80"></p>
 
         <section className="mt-8 rounded-lg border border-white/10 bg-black/40 px-4 py-6 sm:px-6">
@@ -18,15 +19,24 @@ const ProgramsPage = () => {
                 href={`/programs/${program.slug}`}
                 className="group block rounded-lg border border-white/10 bg-black/60 p-4 transition hover:border-white/30 hover:bg-black/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
               >
-                <div className="relative aspect-square w-full overflow-hidden rounded-md border border-white/10 bg-white/5">
-                  <Image
-                    src={program.image}
+                {program.galleryImages && program.galleryImages.length >= 2 ? (
+                  <LifterImageCarousel
+                    images={program.galleryImages}
                     alt={program.title}
-                    fill
-                    className="object-cover transition group-hover:scale-[1.02]"
+                    frameClassName="relative aspect-square w-full overflow-hidden rounded-md border border-white/10 bg-white/5"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 50vw"
                   />
-                </div>
+                ) : (
+                  <div className="relative aspect-square w-full overflow-hidden rounded-md border border-white/10 bg-white/5">
+                    <Image
+                      src={program.image}
+                      alt={program.title}
+                      fill
+                      className="object-cover transition group-hover:scale-[1.02]"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 50vw"
+                    />
+                  </div>
+                )}
 
                 <div>
                   <h2 className="text-lg font-semibold text-white">

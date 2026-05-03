@@ -3,6 +3,8 @@ export type ProgramItem = {
   slug: string;
   title: string;
   image: string;
+  /** When set (2+ URLs), listing + detail show a carousel with a next control. */
+  galleryImages?: string[];
   price: string;
   summary: string;
   details: string[];
@@ -53,13 +55,14 @@ export const PROGRAM_ITEMS: ProgramItem[] = [
     id: 4,
     slug: "recomposition-blueprint",
     title: "Body Recomposition Blueprint",
-    image: "/ben4.png",
-    price: "$50",
-    summary: "Two methods to maximize hypertrophy and shed body fat. The ideal guide for long-term training.",
+    image: "/482.jpg",
+    galleryImages: ["/482.jpg", "/478.jpg", "/475.jpg"],
+    price: "$59 USD",
+    summary: "Aesthetics depend on the amount of muscle in relation to bodyfat. This guide outlines two methods to maximize hypertrophy and shed body fat.",
     details: [
-      "",
-      "",
-      "",
+      "Ideal for intermediate to advanced lifters, or off-season athletes.",
+      "Body recomposition techniques based on scientific evidence.",
+      "Extra muscle mass allows for conversion into massive lifts.",
     ],
   },
 ];

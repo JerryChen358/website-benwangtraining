@@ -130,7 +130,7 @@ const AboutPage = () => {
         </p>
         </div>
         <hr className="my-6 border-t border-white/80" />
-        <p>
+        <p className="text-base text-white/85">
         Disclaimer: we specialize in strength and performance development, not Olympic weightlifting technique. 
           While we may incorporate cleans and their variations to develop power, athletes seeking technical coaching in the snatch or clean & jerk would be better served
           by a dedicated weightlifting coach.

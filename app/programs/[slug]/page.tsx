@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { LifterImageCarousel } from "../lifter-image-carousel";
 import { PROGRAM_ITEMS } from "../program-data";
 
 type ProgramDetailPageProps = {
@@ -25,15 +26,24 @@ const ProgramDetailPage = async ({ params }: ProgramDetailPageProps) => {
   return (
     <div className="min-h-screen px-4 py-10 sm:px-6 sm:py-12">
       <div className="mx-auto flex w-full max-w-5xl flex-col gap-8 rounded-xl border border-white/10 bg-black/40 p-4 sm:p-6 md:flex-row">
-        <div className="relative mx-auto aspect-square w-full max-w-md overflow-hidden rounded-lg border border-white/10 bg-white/5 md:w-1/2">
-          <Image
-            src={program.image}
+        {program.galleryImages && program.galleryImages.length >= 2 ? (
+          <LifterImageCarousel
+            images={program.galleryImages}
             alt={program.title}
-            fill
-            className="object-cover"
+            frameClassName="relative mx-auto aspect-square w-full max-w-md overflow-hidden rounded-lg border border-white/10 bg-white/5 md:w-1/2"
             sizes="(max-width: 768px) 100vw, 50vw"
           />
-        </div>
+        ) : (
+          <div className="relative mx-auto aspect-square w-full max-w-md overflow-hidden rounded-lg border border-white/10 bg-white/5 md:w-1/2">
+            <Image
+              src={program.image}
+              alt={program.title}
+              fill
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 50vw"
+            />
+          </div>
+        )}
 
         <div className="flex w-full flex-col md:w-1/2">
           <p className="text-sm font-medium uppercase tracking-wide text-white/60">
