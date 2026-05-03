@@ -19,6 +19,9 @@ export const generateStaticParams = () => {
   }));
 };
 
+/** Re-evaluate Stripe env on each request (avoids “Unavailable” baked in at build on Vercel). */
+export const dynamic = "force-dynamic";
+
 const ProgramDetailPage = async ({ params }: ProgramDetailPageProps) => {
   const { slug } = await params;
   const program = PROGRAM_ITEMS.find((item) => item.slug === slug);
