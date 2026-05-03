@@ -37,11 +37,7 @@ const CustomProgramsPage = () => {
             you’ll receive a fully customized training program, along with ongoing support to
              answer questions and guide your progress. Programs are spreadsheets with modifiable cells for unlimited repeatability.
           </p>
-          <p>
-          Disclaimer: we specialize in strength and performance development, not Olympic weightlifting technique. 
-          While we may incorporate cleans and their variations to develop power, athletes seeking technical coaching in the snatch or clean & jerk would be better served
-          by a dedicated weightlifting coach.
-          </p>
+        
         </div>
 
         {/* PROGRAM SECTION (NEW) */}

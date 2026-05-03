@@ -1,8 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 
+import { canUseEmbeddedCheckout } from "@/lib/stripe-program-prices";
+import { CheckoutReturnBanner } from "../checkout-return-banner";
 import { LifterImageCarousel } from "../lifter-image-carousel";
+import { ProgramEmbeddedCheckout } from "../program-embedded-checkout";
 import { PROGRAM_ITEMS } from "../program-data";
 
 type ProgramDetailPageProps = {
@@ -23,8 +27,14 @@ const ProgramDetailPage = async ({ params }: ProgramDetailPageProps) => {
     notFound();
   }
 
+  const checkoutReady = canUseEmbeddedCheckout(program.slug);
+
   return (
     <div className="min-h-screen px-4 py-10 sm:px-6 sm:py-12">
+      <Suspense fallback={null}>
+        <CheckoutReturnBanner />
+      </Suspense>
+
       <div className="mx-auto flex w-full max-w-5xl flex-col gap-8 rounded-xl border border-white/10 bg-black/40 p-4 sm:p-6 md:flex-row">
         {program.galleryImages && program.galleryImages.length >= 2 ? (
           <LifterImageCarousel
@@ -64,12 +74,7 @@ const ProgramDetailPage = async ({ params }: ProgramDetailPageProps) => {
 
           <p className="mt-6 text-xl font-semibold text-white">{program.price}</p>
 
-          <button
-            type="button"
-            className="mt-4 inline-flex w-full items-center justify-center rounded-md bg-white px-5 py-3 text-sm font-semibold text-black transition hover:bg-white/90 sm:w-auto"
-          >
-            Purchase Now
-          </button>
+          <ProgramEmbeddedCheckout slug={program.slug} disabled={!checkoutReady} />
 
           <Link
             href="/programs"

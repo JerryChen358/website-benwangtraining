@@ -82,7 +82,7 @@ const CoachingPage = () => {
         
         {/* Left: Text */}
         <div className="space-y-4 text-white/90 sm:w-1/2">
-          <h2 className="text-2xl font-semibold">Coaching Package | $50 USD</h2>
+          <h2 className="text-2xl font-semibold">Coaching Package | $50 USD per week</h2>
           <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:space-y-3 sm:text-base">
             <li>Complimentary 45-minute consultation to assess goals and training background</li>
             <li>Individually tailored training program</li>
@@ -118,7 +118,7 @@ const CoachingPage = () => {
 
       </article>
       <h1 className="text-3xl font-semibold sm:text-3xl text-center mb-6">Your genetics set the blueprint; we uncover your potential.</h1>
-
+      <hr className="my-6 border-t border-white/0" />
     </section>
   </div>
 </div>

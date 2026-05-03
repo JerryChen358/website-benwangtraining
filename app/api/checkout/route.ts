@@ -1,0 +1,61 @@
+import { NextResponse } from "next/server";
+
+import { getStripePriceIdForSlug } from "@/lib/stripe-program-prices";
+import { getStripe } from "@/lib/stripe-server";
+
+function publicSiteUrl() {
+  const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (raw && raw.length > 0) return raw.replace(/\/$/, "");
+  return "http://localhost:3000";
+}
+
+export async function POST(req: Request) {
+  let slug: unknown;
+  try {
+    ({ slug } = await req.json());
+  } catch {
+    return NextResponse.json({ error: "Invalid JSON body" }, { status: 400 });
+  }
+
+  if (typeof slug !== "string" || !slug) {
+    return NextResponse.json({ error: "Missing program slug" }, { status: 400 });
+  }
+
+  const stripe = getStripe();
+  const priceId = getStripePriceIdForSlug(slug);
+
+  if (!stripe || !priceId) {
+    return NextResponse.json(
+      { error: "Checkout is not configured for this program" },
+      { status: 400 },
+    );
+  }
+
+  const siteUrl = publicSiteUrl();
+  const returnUrl = `${siteUrl}/programs/${encodeURIComponent(slug)}?session_id={CHECKOUT_SESSION_ID}`;
+
+  try {
+    const session = await stripe.checkout.sessions.create({
+      mode: "payment",
+      ui_mode: "embedded_page",
+      line_items: [{ price: priceId, quantity: 1 }],
+      return_url: returnUrl,
+      metadata: { program_slug: slug },
+    });
+
+    if (!session.client_secret) {
+      return NextResponse.json(
+        { error: "Checkout session missing client secret" },
+        { status: 500 },
+      );
+    }
+
+    return NextResponse.json({ clientSecret: session.client_secret });
+  } catch (err) {
+    console.error("Stripe checkout session error:", err);
+    return NextResponse.json(
+      { error: "Could not start checkout; try again later" },
+      { status: 502 },
+    );
+  }
+}
