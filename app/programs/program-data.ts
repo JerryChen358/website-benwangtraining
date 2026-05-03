@@ -56,7 +56,7 @@ export const PROGRAM_ITEMS: ProgramItem[] = [
     slug: "recomposition-blueprint",
     title: "Body Recomposition Blueprint",
     image: "/482.jpg",
-    galleryImages: ["/482.jpg", "/478.jpg", "/vlcsnap-2026-05-03-15h52m48s021.png"],
+    galleryImages: ["/482.jpg", "/479.jpg", "/vlcsnap-2026-05-03-15h52m48s021.png", "/vlcsnap-2026-05-03-16h09m32s804.png"],
     price: "$59 USD",
     summary: "Aesthetics depend on the amount of muscle in relation to bodyfat. This guide outlines two methods to maximize hypertrophy and shed body fat.",
     details: [
