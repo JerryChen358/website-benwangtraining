@@ -56,11 +56,11 @@ export const PROGRAM_ITEMS: ProgramItem[] = [
     slug: "recomposition-blueprint",
     title: "Body Recomposition Blueprint",
     image: "/482.jpg",
-    galleryImages: ["/482.jpg", "/478.jpg", "/475.jpg"],
+    galleryImages: ["/482.jpg", "/478.jpg", "/vlcsnap-2026-05-03-15h52m48s021.png"],
     price: "$59 USD",
     summary: "Aesthetics depend on the amount of muscle in relation to bodyfat. This guide outlines two methods to maximize hypertrophy and shed body fat.",
     details: [
-      "Ideal for intermediate to advanced lifters, or off-season athletes.",
+      "Ideal for intermediate to advanced lifters or off-season athletes.",
       "Body recomposition techniques based on scientific evidence.",
       "Extra muscle mass allows for conversion into massive lifts.",
     ],
