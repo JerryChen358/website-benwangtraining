@@ -129,6 +129,12 @@ const AboutPage = () => {
         keep the movement greased and maintain technique, while incurring minimal fatigue. This sets the lifter up well for another attempt at the session. 
         </p>
         </div>
+        <hr className="my-6 border-t border-white/80" />
+        <p>
+        Disclaimer: we specialize in strength and performance development, not Olympic weightlifting technique. 
+          While we may incorporate cleans and their variations to develop power, athletes seeking technical coaching in the snatch or clean & jerk would be better served
+          by a dedicated weightlifting coach.
+        </p>
       </div>
     </div>
   );

@@ -1,19 +1,19 @@
 const CustomProgramsPage = () => {
   const programs = [
     {
-      title: "Type 1: Single Power Lift | $60 🇨🇦",
+      title: "Type 1: Single Power Lift | $60 USD",
       description:
         "Squat, bench press, deadlift, or strict press. For anyone needing personalised programming for a specific lift. Anywhere from 6-12 weeks for one training cycle.",
       image: "/vlcsnap-2026-04-07-21h29m55s261.png",
     },
     {
-      title: "Type 2: Customized Program | $80 🇨🇦",
+      title: "Type 2: Customized Program | $80 USD",
       description:
         "Designed for individuals with one specific goal; i.e., powerlifting total/sub-total, bodybuilding physique/size, athletic development, or other combinations. ",
       image: "/images/program2.jpg",
     },
     {
-      title: "Type 3: Total Coaching | $110 🇨🇦",
+      title: "Type 3: Total Coaching | $110 USD",
       description:
         "",
       image: "/vlcsnap-2025-11-11-12h09m43s165.png",
