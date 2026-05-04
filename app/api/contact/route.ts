@@ -1,9 +1,12 @@
-import { Resend } from "resend";
-
-const resend = new Resend("re_dBFBx92Y_Je83vcb1ktGDQoqDYVvGwwHq");
+import { getResend } from "@/lib/resend-server";
 
 export async function POST(req: Request) {
   try {
+    const resend = getResend();
+    if (!resend) {
+      return Response.json({ error: "Email service not configured" }, { status: 500 });
+    }
+
     const { name, email, subject, message } = await req.json();
 
     const { data, error } = await resend.emails.send({

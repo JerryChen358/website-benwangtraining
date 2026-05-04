@@ -1,7 +1,10 @@
 import { headers } from "next/headers";
 import Stripe from "stripe";
 
+import { sendPurchaseFulfillmentEmail } from "@/lib/send-purchase-fulfillment-email";
 import { getStripe } from "@/lib/stripe-server";
+
+export const runtime = "nodejs";
 
 export async function POST(req: Request) {
   const stripe = getStripe();
@@ -31,13 +34,24 @@ export async function POST(req: Request) {
 
   if (event.type === "checkout.session.completed") {
     const session = event.data.object as Stripe.Checkout.Session;
-
     const programSlug = session.metadata?.program_slug;
-    const email = session.customer_details?.email;
+    const email =
+      session.customer_details?.email ??
+      (typeof session.customer_email === "string" ? session.customer_email : null);
 
-    void programSlug;
-    void email;
-    // Fulfillment: persist purchase, grant access, send email (e.g. Resend), etc.
+    if (programSlug && email) {
+      const result = await sendPurchaseFulfillmentEmail({ to: email, programSlug });
+      if (!result.ok) {
+        console.error("Fulfillment email failed:", result.message);
+        return new Response("Fulfillment failed", { status: 500 });
+      }
+    } else {
+      console.error(
+        "checkout.session.completed missing program_slug or email",
+        session.id,
+        { programSlug, hasEmail: Boolean(email) },
+      );
+    }
   }
 
   return new Response("OK");

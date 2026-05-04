@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import Stripe from "stripe";
 
 import { getStripePriceIdForSlug } from "@/lib/stripe-program-prices";
 import { getStripe } from "@/lib/stripe-server";
@@ -53,8 +54,22 @@ export async function POST(req: Request) {
     return NextResponse.json({ clientSecret: session.client_secret });
   } catch (err) {
     console.error("Stripe checkout session error:", err);
+
+    let message = "Could not start checkout; try again later";
+    let code: string | undefined;
+
+    if (err instanceof Stripe.errors.StripeError) {
+      message = err.message;
+      code = err.code ?? undefined;
+    } else if (err instanceof Error) {
+      message = err.message;
+    }
+
     return NextResponse.json(
-      { error: "Could not start checkout; try again later" },
+      {
+        error: message,
+        ...(code ? { code } : {}),
+      },
       { status: 502 },
     );
   }
