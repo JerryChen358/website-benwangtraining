@@ -7,6 +7,7 @@ import path from "path";
  */
 const CUSTOM_FILENAME: Partial<Record<string, string>> = {
   "wang-squat": "Wang Squat Program.pdf",
+  "recomp-program": "Wang Squat Program.pdf",
 };
 
 export function getProgramDeliveryFilePath(slug: string): string {
