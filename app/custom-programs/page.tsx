@@ -39,6 +39,16 @@ const CustomProgramsPage = () => {
           </p>
         
         </div>
+        <div className="mt-8 flex justify-center">
+          <a
+            href="https://www.google.com/"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center justify-center rounded bg-white px-6 py-3 text-sm font-medium text-black transition-colors hover:bg-white/90 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black sm:text-base"
+          >
+            Book Free Consultation
+          </a>
+        </div>
 
         {/* PROGRAM SECTION (NEW) */}
         <div className="mt-14 flex flex-col gap-14">
@@ -64,18 +74,6 @@ const CustomProgramsPage = () => {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* CTA */}
-        <div className="mt-16 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
-          <a
-            href="https://www.google.com/"
-            target="_blank"
-            rel="noreferrer"
-            className="shrink-0 rounded bg-white px-6 py-3 text-sm font-medium text-black transition-colors hover:bg-white/90 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black sm:text-base"
-          >
-            Free Consultation
-          </a>
         </div>
       </div>
     </div>
