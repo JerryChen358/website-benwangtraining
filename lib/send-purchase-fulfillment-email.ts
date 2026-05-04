@@ -24,14 +24,16 @@ export async function sendPurchaseFulfillmentEmail(params: {
   const filePath = getProgramDeliveryFilePath(programSlug);
   const hasFile = programDeliveryFileExists(programSlug);
 
-  const attachments = hasFile
-    ? [
-        {
-          filename: path.basename(filePath),
-          path: filePath,
-        },
-      ]
-    : undefined;
+  const fileUrl =
+  `${process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "https://wangtraining.com"}` +
+  "/program-files/Wang%20Squat%20Program.pdf";
+
+  const attachments = [
+    {
+      filename: "Wang Squat Program.pdf",
+      path: fileUrl, // MUST be https://
+    },
+  ];
 
   if (!hasFile) {
     console.warn(
