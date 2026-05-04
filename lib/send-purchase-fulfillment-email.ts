@@ -49,13 +49,14 @@ export async function sendPurchaseFulfillmentEmail(params: {
   const { data, error } = await resend.emails.send({
     from,
     to: [to],
-    subject: `Your download: ${title}`,
+    replyTo: "wangtrainingsystems@gmail.com",
+    subject: `Your Program: ${title}`,
     html: `
       <p>Thanks for your purchase.</p>
       <p><strong>${title}</strong></p>
       ${
         hasFile
-          ? "<p>Your PDF is attached to this email.</p>"
+          ? "<p>Your program is attached to this email.</p>"
           : "<p>We could not attach your file automatically. Please reply to this email and we will send it shortly.</p>"
       }
       <p>— Wang Training</p>
