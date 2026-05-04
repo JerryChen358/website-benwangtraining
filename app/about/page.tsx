@@ -125,7 +125,7 @@ const AboutPage = () => {
         </p>
         <p className="text-base text-white/85">
         Another option is to perform half of the prescribed work, and re-attempt the workout in a few days. Sometimes a lifter is unable to express
-        their strength properly due to fatigue. If 80kg felt slow and heavy, stop at rep three, set one. Drop the weight a little, then do half of the sets. This will
+        their strength properly due to fatigue. If 80kg felt slow and heavy, stop at Set 1 Rep 3. Drop the weight a little, then do half of the sets. This will
         keep the movement greased and maintain technique, while incurring minimal fatigue. This sets the lifter up well for another attempt at the session. 
         </p>
         </div>

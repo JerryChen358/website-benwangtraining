@@ -7,7 +7,7 @@ import { getStripe } from "@/lib/stripe-server";
 function publicSiteUrl() {
   const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim();
   if (raw && raw.length > 0) return raw.replace(/\/$/, "");
-  return "http://localhost:3000";
+  return "https://wangtraining.com/programs";
 }
 
 export async function POST(req: Request) {
