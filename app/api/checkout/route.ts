@@ -7,7 +7,7 @@ import { getStripe } from "@/lib/stripe-server";
 function publicSiteUrl() {
   const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim();
   if (raw && raw.length > 0) return raw.replace(/\/$/, "");
-  return "https://wangtraining.com/programs";
+  return "https://wangtraining.com/progams";
 }
 
 export async function POST(req: Request) {
@@ -41,6 +41,7 @@ export async function POST(req: Request) {
       ui_mode: "embedded_page",
       line_items: [{ price: priceId, quantity: 1 }],
       return_url: returnUrl,
+      customer_creation: "always",
       metadata: { program_slug: slug },
     });
 

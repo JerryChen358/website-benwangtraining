@@ -39,6 +39,11 @@ export async function sendPurchaseFulfillmentEmail(params: {
     );
   }
 
+
+  console.log("ABOUT TO SEND EMAIL:", {
+    to,
+    programSlug,
+  });
   const { data, error } = await resend.emails.send({
     from,
     to: [to],
@@ -55,6 +60,8 @@ export async function sendPurchaseFulfillmentEmail(params: {
     `,
     attachments,
   });
+
+  console.log("RESEND RESPONSE:", { data, error });
 
   if (error) {
     console.error("Resend fulfillment error:", error);

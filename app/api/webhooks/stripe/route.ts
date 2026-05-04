@@ -25,7 +25,7 @@ export async function POST(req: Request) {
   }
 
   let event: Stripe.Event;
-
+  
   try {
     event = stripe.webhooks.constructEvent(body, sig, secret);
   } catch {
@@ -34,6 +34,13 @@ export async function POST(req: Request) {
 
   if (event.type === "checkout.session.completed") {
     const session = event.data.object as Stripe.Checkout.Session;
+    console.log("SESSION DEBUG:", {
+        id: session.id,
+        metadata: session.metadata,
+        email: session.customer_details?.email,
+        customer_email: session.customer_email,
+      });
+
     const programSlug = session.metadata?.program_slug;
     const email =
       session.customer_details?.email ??
