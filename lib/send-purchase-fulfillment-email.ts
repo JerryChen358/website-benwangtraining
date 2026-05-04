@@ -5,7 +5,7 @@ import { PROGRAM_ITEMS } from "@/app/programs/program-data";
 import { getProgramDeliveryFilePath, programDeliveryFileExists } from "./program-delivery-files";
 import { getResend } from "./resend-server";
 
-const defaultFrom = "Wang Training <contact@wangtraining.com>";
+const defaultFrom = "Wang Training Systems <contact@wangtraining.com>";
 
 export async function sendPurchaseFulfillmentEmail(params: {
   to: string;

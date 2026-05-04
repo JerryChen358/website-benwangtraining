@@ -32,7 +32,7 @@ export function CheckoutReturnBanner() {
       if (cancelled) return;
 
       if (status === "complete") {
-        setMessage("Payment complete. You should receive confirmation by email shortly.");
+        setMessage("Payment complete. You should receive confirmation by email shortly. Please check your spam mailbox.");
       } else if (status === "open") {
         setMessage("Checkout did not finish. You can try again from Purchase Now.");
       } else if (status) {
