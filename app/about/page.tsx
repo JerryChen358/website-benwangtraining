@@ -19,7 +19,7 @@ const AboutPage = () => {
   return (
     <div className="min-h-screen px-6 py-12">
       <div className="mx-auto max-w-6xl">
-        <h1 className="mb-8 text-3xl sm:text-4xl font-['Times_New_Roman'] [font-variant:small-caps]">ben wang, nasm-cpt</h1>
+        <h1 className="mb-8 text-3xl sm:text-4xl font-[''] [font-variant:small-caps]">ben wang, nasm-cpt</h1>
 
         <div className="mb-12 space-y-8">
           <p className="text-base text-white/90">
