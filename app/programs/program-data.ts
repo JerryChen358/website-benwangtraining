@@ -22,7 +22,8 @@ export const PROGRAM_ITEMS: ProgramItem[] = [
       "8-12 week program with 2-3 sessions per week.",
       "Includes accessory exercises.",
       "Detailed max-out strategy + contingency plan to extend peak.",
-      "Integrate with powerlifting, hypertrophy, or hybrid training splits.",
+      "Integrate into powerlifting, hypertrophy, or hybrid training splits.",
+      "Minimal equipment required.",
     ],
   },
   {
