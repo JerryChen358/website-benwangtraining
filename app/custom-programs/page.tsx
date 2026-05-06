@@ -41,7 +41,7 @@ const CustomProgramsPage = () => {
         </div>
         <div className="mt-8 flex justify-center">
           <a
-            href="https://www.google.com/"
+            href="https://calendly.com/wangtrainingsystems/one-hour-consultation"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center justify-center rounded bg-white px-6 py-3 text-sm font-medium text-black transition-colors hover:bg-white/90 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black sm:text-base"

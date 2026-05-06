@@ -95,7 +95,7 @@ const CoachingPage = () => {
           </ul>
 
           <a
-            href="https://calendly.com/trdfxs/30min"
+            href="https://calendly.com/wangtrainingsystems/consultation"
             target="_blank"
             rel="noreferrer"
             className={buttonClass}

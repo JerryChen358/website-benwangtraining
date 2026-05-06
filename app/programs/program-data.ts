@@ -54,6 +54,15 @@ export const PROGRAM_ITEMS: ProgramItem[] = [
   },
   {
     id: 4,
+    slug: "wang-bench",
+    title: "Wang Bench Cycle",
+    image: "/bench.png",
+    price: "$40 USD",
+    summary: "Bench program.",
+    details: [],
+  },
+  {
+    id: 5,
     slug: "recomposition-blueprint",
     title: "Body Recomposition Blueprint",
     image: "/482.jpg",
