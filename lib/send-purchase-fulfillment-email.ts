@@ -47,7 +47,7 @@ export async function sendPurchaseFulfillmentEmail(params: {
     to,
     programSlug,
   });
-  const displayName = session.customer_details?.name || undefined;
+const displayName = params.name || "there";
   const { data, error } = await resend.emails.send({
     from,
     to: [to],
