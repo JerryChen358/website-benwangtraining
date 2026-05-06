@@ -74,8 +74,8 @@ const AboutPage = () => {
           */}
         </div>
         <div className="mt-12 space-y-3">
-          <h2 className="mb-8 text-3xl sm:text-4xl font-['Times_New_Roman'] [font-variant:small-caps]">Our training philosophy</h2>
-          <h2 className="mb-4 text-base font-['Times_New_Roman'] [font-variant:small-caps] sm:text-2xl">HYPERTROPHY AND CARDIO</h2>
+          <h2 className="mb-8 text-3xl sm:text-4xl font-[''] [font-variant:small-caps]">Our training philosophy</h2>
+          <h2 className="mb-4 text-base font-[''] [font-variant:small-caps] sm:text-2xl">HYPERTROPHY AND CARDIO</h2>
           <p className=" text-base text-white/85">
             We focus on both long-term and short-term development. Each program is not only designed to produce 
             significant progress within each mesocycle, but also sets you up for repeated mesocycles of the same program or different training. 
@@ -94,7 +94,7 @@ const AboutPage = () => {
           </p>
         </div>
         <div className="mt-6 space-y-3">
-        <h2 className="mb-4 text-base font-['Times_New_Roman'] [font-variant:small-caps] sm:text-2xl">DELOADS</h2>
+        <h2 className="mb-4 text-base font-[''] [font-variant:small-caps] sm:text-2xl">DELOADS</h2>
           <p className="text-base text-white/85">
              For some of our programs there is a prescribed deload. As the intensity increases, fatigue will too. Too much fatigue may hinder
              a lifter's ability to perform quality reps; various tissues that are underrecovered could alter technique, cause pain, and make sessions
@@ -107,7 +107,7 @@ const AboutPage = () => {
           </p>
         </div>
         <div className="mt-6 space-y-3">
-        <h2 className="mb-4 text-base font-['Times_New_Roman'] [font-variant:small-caps] sm:text-2xl">AUTO-REGULATION</h2>
+        <h2 className="mb-4 text-base font-[''] [font-variant:small-caps] sm:text-2xl">AUTO-REGULATION</h2>
         <p className="text-base text-white/85">
             There should be progression from week to week, alike to momentum. We measure the progression by increasing
             the load on the same exercises. Load increase also facilitates continued adaptation, making load management an important factor when 
