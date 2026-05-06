@@ -35,11 +35,11 @@ const CoachingPage = () => {
   <div className="mx-auto max-w-6xl">
     
 
-    <section className="mt-10 space-y-12">
+    <section className="mt-2 sm:mt-10 space-y-12">
 
       {/* Block 1: Why Choose */}
       <article className="flex flex-col items-center text-center gap-6">
-        <div className="space-y-6 text-white/90 max-w-2xl w-full px-4">
+        <div className="space-y-6 text-white/90 max-w-3xl w-full px-2 sm:px-4">
           
           <h2 className="text-2xl font-semibold">
             Why choose Wang Training Systems?
@@ -54,8 +54,8 @@ const CoachingPage = () => {
           </div>
 
           <p className="text-sm leading-relaxed sm:text-base">
-            Individual coaching is the most effective way to improve. With our expertise in helping lifters, we can guarantee
-            guidance in the right direction. We will identify what you expect out of training,
+            Individual coaching is the most effective way to improve. With our expertise in helping lifters, we guarantee
+           the proper guidance to achieve your goals.
             and lead you accordingly.
           </p>
 

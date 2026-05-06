@@ -9,6 +9,7 @@ const defaultFrom = "Wang Training Systems <contact@wangtraining.com>";
 
 export async function sendPurchaseFulfillmentEmail(params: {
   to: string;
+  name?: string;
   programSlug: string;
 }): Promise<{ ok: true } | { ok: false; message: string }> {
   const { to, programSlug } = params;
@@ -46,12 +47,14 @@ export async function sendPurchaseFulfillmentEmail(params: {
     to,
     programSlug,
   });
+  const displayName = session.customer_details?.name || undefined;
   const { data, error } = await resend.emails.send({
     from,
     to: [to],
     replyTo: "wangtrainingsystems@gmail.com",
     subject: `Your Program: ${title}`,
     html: `
+      <p>Hi ${displayName},</p>
       <p>Thanks for your purchase.</p>
       <p><strong>${title}</strong></p>
       ${
