@@ -35,13 +35,13 @@ const CoachingPage = () => {
   <div className="mx-auto max-w-6xl">
     
 
-    <section className="mt-2 sm:mt-10 space-y-12">
+    <section className="mt-1 sm:mt-10 space-y-12">
 
       {/* Block 1: Why Choose */}
       <article className="flex flex-col items-center text-center gap-6">
         <div className="space-y-6 text-white/90 max-w-4xl w-full px-3 sm:px-4">
           
-          <h2 className="text-xl sm:text-2xl font-semibold whitespace-nowrap text-center w-full">
+          <h2 className="text-xl sm:text-2xl font-semibold text-center w-full leading-tight">
             Why choose Wang Training Systems?
           </h2>
 
