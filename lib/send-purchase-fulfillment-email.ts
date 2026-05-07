@@ -59,10 +59,11 @@ const displayName = params.name || "there";
       <p><strong>${title}</strong></p>
       ${
         hasFile
-          ? "<p>Your program is attached to this email.</p>"
+          ? "<p>Your program is attached to this email. Please refer to our website for any inquiries, or reach us at wangtrainingsystems@gmail.com.</p>"
           : "<p>We could not attach your file automatically. Please reply to this email and we will send it shortly.</p>"
       }
-      <p>— Wang Training</p>
+      <p>-Wang Training Systems</p>
+      <p>Your genetics set the blueprint; we uncover your potential.</p> 
     `,
     attachments,
   });

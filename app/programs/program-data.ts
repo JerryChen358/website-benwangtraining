@@ -42,9 +42,9 @@ export const PROGRAM_ITEMS: ProgramItem[] = [
   {
     id: 3,
     slug: "recomp-program",
-    title: "General Muscle Building and Fat Loss",
+    title: "COMING SOON",
     image: "/Matteo.jpg",
-    price: "$35 USD",
+    price: "",
     summary: "",
     details: [
       "",
@@ -55,24 +55,24 @@ export const PROGRAM_ITEMS: ProgramItem[] = [
   {
     id: 4,
     slug: "wang-bench",
-    title: "Wang Bench Cycle",
+    title: "COMING SOON",
     image: "/bench.png",
-    price: "$40 USD",
+    price: "",
     summary: "Bench program.",
     details: [],
   },
-  {
-    id: 5,
-    slug: "recomposition-blueprint",
-    title: "Body Recomposition Blueprint",
-    image: "/482.jpg",
-    galleryImages: ["/482.jpg", "/479.jpg", "/vlcsnap-2026-05-03-15h52m48s021.png", "/vlcsnap-2026-05-03-16h09m32s804.png"],
-    price: "$59 USD",
-    summary: "Aesthetics depend on the amount of muscle in relation to bodyfat. This guide outlines two methods to maximize hypertrophy and shed body fat.",
-    details: [
-      "Ideal for intermediate to advanced lifters or off-season athletes.",
-      "Body recomposition techniques based on scientific evidence.",
-      "Extra muscle mass allows for conversion into massive lifts.",
-    ],
-  },
+  //{
+    //id: 5,
+    //slug: "recomposition-blueprint",
+    //title: "Body Recomposition Blueprint",
+    //image: "/482.jpg",
+    //galleryImages: ["/482.jpg", "/479.jpg", "/vlcsnap-2026-05-03-15h52m48s021.png", "/vlcsnap-2026-05-03-16h09m32s804.png"],
+    //price: "$59 USD",
+    //summary: "Aesthetics depend on the amount of muscle in relation to bodyfat. This guide outlines two methods to maximize hypertrophy and shed body fat.",
+    //details: [
+      //"Ideal for intermediate to advanced lifters or off-season athletes.",
+      //"Body recomposition techniques based on scientific evidence.",
+      //"Extra muscle mass allows for conversion into massive lifts.",
+    //],
+  //},
 ];
