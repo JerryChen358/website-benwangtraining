@@ -39,9 +39,9 @@ const CoachingPage = () => {
 
       {/* Block 1: Why Choose */}
       <article className="flex flex-col items-center text-center gap-6">
-        <div className="space-y-6 text-white/90 max-w-3xl w-full px-2 sm:px-4">
+        <div className="space-y-6 text-white/90 max-w-3xl w-full px-6 sm:px-4">
           
-          <h2 className="text-2xl font-semibold">
+          <h2 className="text-[clamp(1.1rem,4vw,1.5rem)] font-semibold whitespace-nowrap">
             Why choose Wang Training Systems?
           </h2>
 
@@ -82,7 +82,7 @@ const CoachingPage = () => {
         
         {/* Left: Text */}
         <div className="space-y-4 text-white/90 sm:w-1/2">
-          <h2 className="text-2xl font-semibold">Coaching Package | $50 USD per week</h2>
+          <h2 className="text-2xl font-semibold">Coaching Package | $50 USD bi-weekly</h2>
           <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:space-y-3 sm:text-base">
             <li>Complimentary 45-minute consultation to assess goals and training background</li>
             <li>Individually tailored training program</li>
