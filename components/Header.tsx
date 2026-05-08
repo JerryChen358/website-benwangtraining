@@ -35,10 +35,10 @@ export const Header = () => {
           aria-label="Go to home"
         >
           <Image
-            src="/vecteezy_golden-luxury-beauty-classic-letter-w-brand-icon_35880779.jpg"
+            src="/Wang Logo.png"
             alt="Site logo"
-            width={70}
-            height={70}
+            width={90}
+            height={90}
             className="h-10 w-10 object-contain sm:h-12 sm:w-12 scale-150"
             priority
           />

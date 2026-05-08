@@ -39,16 +39,6 @@ const MainPage = () => {
       </div>
       {/* Attribution text below video */}
       <div className="mx-auto mt-2 w-full max-w-6xl text-center">
-        <p className="text-xs text-gray-400">
-          <a
-            href="https://www.vecteezy.com/free-vector/w"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:underline"
-          >
-            W Vectors by Vecteezy
-          </a>
-        </p>
       </div>
       
     </div>
