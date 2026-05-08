@@ -64,7 +64,7 @@ export const Header = () => {
 
           {/* Hamburger */}
           <button
-            className="text-white sm:hidden"
+            className="absolute right-4 top-1/2 -translate-y-1/2 text-white sm:hidden"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle menu"
           >
