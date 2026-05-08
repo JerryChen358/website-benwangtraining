@@ -8,7 +8,7 @@ const ProgramsPage = () => {
   return (
     <div className="min-h-screen px-6 py-12">
       <div className="mx-auto max-w-6xl">
-        <h1 className="mb-8 text-3xl sm:text-5xl font-[''] [font-variant:small-caps]">wang system programs</h1>
+        <h1 className="mb-8 text-3xl sm:text-5xl font-['semibold'] [font-variant:small-caps]">wang system programs</h1>
         <p className="mt-4 text-white/80"></p>
 
         <section className="mt-8 rounded-lg border border-white/10 bg-black/40 px-4 py-6 sm:px-6">

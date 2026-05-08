@@ -45,6 +45,7 @@ const CoachingPage = () => {
             why choose wang training?
           </h2>
 
+
           <div className="space-y-2">
             <p className="font-semibold">To increase powerlifting total</p>
             <p className="font-semibold">To build sport-specific strength and endurance</p>
@@ -59,7 +60,7 @@ const CoachingPage = () => {
           achieve your goals.
           </p>
 
-          <h2 className="text-2xl font-semibold">
+          <h2 className="text-3xl font-['semibold'] [font-variant:small-caps]">
             Think you'll be fine on your own?
           </h2>
 
@@ -82,7 +83,7 @@ const CoachingPage = () => {
         
         {/* Left: Text */}
         <div className="space-y-4 text-white/90 sm:w-1/2">
-          <h2 className="text-2xl font-semibold">Coaching Package | $50 USD bi-weekly</h2>
+          <h2 className="text-2xl font-semibold [font-variant:small-caps]">Coaching Package | $50 USD bi-weekly</h2>
           <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:space-y-3 sm:text-base">
             <li>Complimentary 45-minute consultation to assess goals and training background</li>
             <li>Individually tailored training program</li>
@@ -117,7 +118,7 @@ const CoachingPage = () => {
         </div>
 
       </article>
-      <h1 className="text-3xl font-semibold sm:text-3xl text-center mb-6">Your genetics set the blueprint; we uncover your potential.</h1>
+      <h1 className="text-3xl font-semibold sm:text-3xl text-center mb-6 [font-variant:small-caps] ">Your genetics set the blueprint; we uncover your potential.</h1>
       <hr className="my-6 border-t border-white/0" />
     </section>
   </div>
