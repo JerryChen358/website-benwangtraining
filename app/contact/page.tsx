@@ -52,7 +52,7 @@ const ContactPage = () => {
   return (
     <div className="min-h-screen px-6 py-12">
       <div className="mx-auto max-w-2xl">
-        <h1 className="mb-4 text-3xl font-semibold sm:text-4xl">Contact</h1>
+        <h1 className="mb-4 text-3xl sm:text-5xl font-['semibold'] [font-variant:small-caps]">contact</h1>
         <p className="mb-4 text-base text-white/80">
         Book a free consultation, or send us any questions or inquiries. We will get back to you as soon as possible. 
         </p>

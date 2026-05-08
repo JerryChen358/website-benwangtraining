@@ -21,12 +21,10 @@ const CustomProgramsPage = () => {
   ];
 
   return (
-    <div className="min-h-screen px-6 py-12">
+    <div className="min-h-screen px-6 py-4 sm:py-6">
       {/* WIDEN container */}
       <div className="mx-auto max-w-5xl">
-        <h1 className="text-3xl font-semibold sm:text-4xl">
-          Custom Programs
-        </h1>
+        <h1 className="mb-4 text-3xl sm:text-5xl font-[''] [font-variant:small-caps]">custom programs</h1>
 
         {/* Intro */}
         <div className="mt-6 space-y-4 text-white/90">

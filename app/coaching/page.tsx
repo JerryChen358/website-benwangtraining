@@ -40,9 +40,9 @@ const CoachingPage = () => {
       {/* Block 1: Why Choose */}
       <article className="flex flex-col items-center text-center gap-6">
         <div className="space-y-6 text-white/90 max-w-4xl w-full px-3 sm:px-4">
-          
-          <h2 className="text-xl sm:text-2xl font-semibold text-center w-full leading-tight">
-            Why choose Wang Training Systems?
+        
+          <h2 className="text-xl sm:text-3xl font-['semibold'] [font-variant:small-caps] text-center w-full leading-tight">
+            why choose wang training?
           </h2>
 
           <div className="space-y-2">
