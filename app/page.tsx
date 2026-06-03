@@ -30,6 +30,7 @@ const MainPage = () => {
             muted
             loop
             playsInline
+            poster = "/home_video_poster.png"
             aria-label="Background video on the home page"
           >
             <source src="/home_video.mp4" type="video/mp4" />
@@ -37,10 +38,10 @@ const MainPage = () => {
           </video>
         </section>
       </div>
-      {/* Attribution text below video */}
-      <div className="mx-auto mt-2 w-full max-w-6xl text-center">
-      </div>
       
+        <p className="text-sm text-center text-white/70 mt-2">
+          Video may demonstrate unsound lifting practices.
+        </p>
     </div>
   );
 };

@@ -46,8 +46,10 @@ export async function POST(req: Request) {
       session.customer_details?.email ??
       (typeof session.customer_email === "string" ? session.customer_email : null);
 
+    const name = session.customer_details?.name || undefined;
+    
     if (programSlug && email) {
-      const result = await sendPurchaseFulfillmentEmail({ to: email, programSlug });
+      const result = await sendPurchaseFulfillmentEmail({ to: email, name, programSlug });
       if (!result.ok) {
         console.error("Fulfillment email failed:", result.message);
         return new Response("Fulfillment failed", { status: 500 });
