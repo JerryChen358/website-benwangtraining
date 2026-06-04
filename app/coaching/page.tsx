@@ -27,105 +27,117 @@ const CoachingPage = () => {
 
   return (
     <div className="min-h-screen px-6 py-0">
-      <div className="mx-auto max-w-6xl">
-       
+      <div className="mx-auto max-w-6xl space-y-12">
 
-        <section className="mt-10 space-y-10">
-        <div className="min-h-screen px-6 py-0">
-  <div className="mx-auto max-w-6xl">
-    
+        {/* Block 1: Why Choose */}
+        <article className="flex flex-col items-center text-center gap-3 sm:gap-6">
+          <div className="w-full max-w-4xl space-y-2 px-3 sm:px-4 text-white/90">
 
-    <section className="mt-1 sm:mt-10 space-y-12">
+            <h2 className="w-full text-center text-xl leading-tight font-['semibold'] [font-variant:small-caps] sm:text-3xl">
+              why choose wang training?
+            </h2>
 
-      {/* Block 1: Why Choose */}
-      <article className="flex flex-col items-center text-center gap-6">
-        <div className="space-y-6 text-white/90 max-w-4xl w-full px-3 sm:px-4">
-        
-          <h2 className="text-xl sm:text-3xl font-['semibold'] [font-variant:small-caps] text-center w-full leading-tight">
-            why choose wang training?
-          </h2>
+            <div className="space-y-2">
+              <p className="rounded-lg bg-zinc-800 px-4 py-2 font-semibold">
+                To increase powerlifting total
+              </p>
+              <p className="rounded-lg bg-zinc-800 px-4 py-2 font-semibold">
+                To build sport-specific strength and endurance
+              </p>
+              <p className="rounded-lg bg-zinc-800 px-4 py-2 font-semibold">
+                To optimise body composition through nutrition and training
+              </p>
+              <p className="rounded-lg bg-zinc-800 px-4 py-2 font-semibold">
+                To increase muscle mass
+              </p>
+              <p className="rounded-lg bg-zinc-800 px-4 py-2 font-semibold">
+                To achieve a "better" physique
+              </p>
+            </div>
 
+            <p className="pt-4 text-sm leading-relaxed sm:text-base">
+              Individual coaching is the most effective way to improve. With our expertise
+              in helping lifters, we provide the guidance and structure needed to help you
+              achieve your goals.
+            </p>
+            
+            <div className="space-y-2 sm:space-y-6">
+              <h2 className="pt-2 text-3xl font-['semibold'] [font-variant:small-caps]">
+                Think you'll be fine on your own?
+              </h2>
 
-          <div className="space-y-2">
-            <p className="font-semibold">To increase powerlifting total</p>
-            <p className="font-semibold">To build sport-specific strength and endurance</p>
-            <p className="font-semibold">To optimise body composition through nutrition and training</p>
-            <p className="font-semibold">To increase muscle mass</p>
-            <p className="font-semibold">To achieve a "better" physique</p>
+              <button
+                type="button"
+                onClick={handleOpenProgramsModal}
+                className={buttonClass}
+                aria-label="Open programs options"
+                aria-haspopup="dialog"
+              >
+                Programs
+              </button>
+            </div>
+          </div>
+        </article>
+
+        {/* Block 2: Coaching Package + Image */}
+        <article className="flex flex-col gap-6 sm:flex-row sm:items-start">
+
+          <div className="space-y-4 text-white/90 sm:w-1/2">
+            <h2 className="text-2xl font-semibold [font-variant:small-caps]">
+              Coaching Package | $50 USD bi-weekly
+            </h2>
+
+            <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:text-base">
+              <p className="text-sm leading-relaxed sm:text-base">
+              Complimentary 45-minute consultation where we break down where you are and where you want to be. Bring your training history and any information which may be relevant. We'll assess everything, take over, and build what actually works. 
+              </p>
+              <p className="mt-3 text-sm leading-relaxed sm:text-base">
+              We will work on creating an individually tailored training program, oftentimes incorporating our own programs.
+              </p>
+              <p className="mt-3 text-sm leading-relaxed sm:text-base">
+              Ben Wang is a certified nutritionist and will handle any nutrition-related issues or questions directly. Every program also includes a structured nutrition component built around your goals and the requirements of your training.
+              </p>
+              <p className="mt-3 text-sm leading-relaxed sm:text-base"> 
+              In addition to ongoing WhatsApp support, video call check-ins are available upon request for adjustments, feedback, and training decisions. 
+              </p>
+            </ul>
+
+            <a
+              href="https://calendly.com/wangtrainingsystems/consultation"
+              target="_blank"
+              rel="noreferrer"
+              className={buttonClass}
+            >
+              Book Consultation
+            </a>
           </div>
 
-          <p className="text-sm leading-relaxed sm:text-base ">
-          Individual coaching is the most effective way to improve. With our expertise
-          in helping lifters, we provide the guidance and structure needed to help you
-          achieve your goals.
-          </p>
+          <div className="h-96 overflow-hidden rounded-2xl sm:w-2/5">
+            <img
+              src="/vlcsnap-2026-04-10-00h38m20s772.png"
+              alt="Coaching"
+              className="h-full w-full object-cover object-[50%_57%]"
+            />
+          </div>
 
-          <h2 className="text-3xl font-['semibold'] [font-variant:small-caps]">
-            Think you'll be fine on your own?
-          </h2>
-
-          <button
-            type="button"
-            onClick={handleOpenProgramsModal}
-            className={buttonClass}
-            tabIndex={0}
-            aria-label="Open programs options"
-            aria-haspopup="dialog"
-          >
-            Programs
-          </button>
-
-        </div>
-      </article>
-
-      {/* Block 2: Coaching Package + Image */}
-      <article className="flex flex-col gap-6 sm:flex-row sm:items-start">
-        
-        {/* Left: Text */}
-        <div className="space-y-4 text-white/90 sm:w-1/2">
-          <h2 className="text-2xl font-semibold [font-variant:small-caps]">Coaching Package | $50 USD bi-weekly</h2>
-          <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:space-y-3 sm:text-base">
-            <li>Complimentary 45-minute consultation to assess goals and training background</li>
-            <li>Individually tailored training program</li>
-            <li>Nutrition guidance included as needed</li>
-            <li>
-            Regular check-ins and adjustments via video calls (scheduled or on request)
-            </li>
-            <li>Direct, ongoing support via WhatsApp</li>
-    
-          </ul>
-
-          <a
-            href="https://calendly.com/wangtrainingsystems/consultation"
-            target="_blank"
-            rel="noreferrer"
-            className={buttonClass}
-            tabIndex={0}
-            aria-label="Open consultation link in a new tab"
-          >
-            Book Consultation
-          </a>
-        </div>
-
-        {/* Right: Image */}
-        <div className="sm:w-1/2 h-96 overflow-hidden rounded-2xl">
-          {/* Replace with your actual image */}
+        </article>
+        <div className="space-y-0">
           <img
-            src="/vlcsnap-2026-04-10-00h38m20s772.png"
-            alt="Coaching"
-            className="w-full h-full object-cover object-[50%_57%]"
+            src="/wang logo white on black.png"
+            alt="Wang Training Systems"
+            className="w-48 sm:w-64 md:w-80 h-auto mx-auto"
           />
+
+          <p className="text-center text-3xl font-['semibold'] [font-variant:small-caps]">
+            Your genetics set the blueprint; we uncover your potential.
+          </p>
         </div>
 
-      </article>
-      <h1 className="text-3xl font-semibold sm:text-3xl text-center mb-6 [font-variant:small-caps] ">Your genetics set the blueprint; we uncover your potential.</h1>
-      <hr className="my-6 border-t border-white/0" />
-    </section>
-  </div>
-</div>
-        </section>
+        <hr className="border-t border-white/0" />
+
       </div>
 
+      {/* Modal */}
       {isProgramsModalOpen && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 px-4"
@@ -133,33 +145,20 @@ const CoachingPage = () => {
           onKeyDown={handleKeyDown}
           role="dialog"
           aria-modal="true"
-          aria-labelledby="programs-modal-title"
         >
           <div
             className="w-full max-w-md rounded-lg border border-white/20 bg-black p-6 shadow-xl"
             onClick={(e) => e.stopPropagation()}
-            onKeyDown={handleKeyDown}
           >
-            <h3 id="programs-modal-title" className="mb-4 text-lg font-semibold text-white">
+            <h3 className="mb-4 text-lg font-semibold text-white">
               Choose an option
             </h3>
+
             <div className="flex flex-col gap-3">
-              <Link
-                href="/programs"
-                onClick={handleCloseProgramsModal}
-                className={buttonClass}
-                tabIndex={0}
-                aria-label="Go to Programs page"
-              >
+              <Link href="/programs" onClick={handleCloseProgramsModal} className={buttonClass}>
                 Programs
               </Link>
-              <Link
-                href="/custom-programs"
-                onClick={handleCloseProgramsModal}
-                className={buttonClass}
-                tabIndex={0}
-                aria-label="Go to Custom programs page"
-              >
+              <Link href="/custom-programs" onClick={handleCloseProgramsModal} className={buttonClass}>
                 Custom programs
               </Link>
             </div>

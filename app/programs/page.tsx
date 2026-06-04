@@ -6,12 +6,14 @@ import { PROGRAM_ITEMS } from "./program-data";
 
 const ProgramsPage = () => {
   return (
-    <div className="min-h-screen px-6 py-12">
+    <div className="min-h-screen px-6 py-4">
       <div className="mx-auto max-w-6xl">
-        <h1 className="mb-8 text-3xl sm:text-5xl font-['semibold'] [font-variant:small-caps]">wang system programs</h1>
-        <p className="mt-4 text-white/80"></p>
+        <h1 className="text-center mb-3 text-3xl sm:text-5xl font-['semibold'] [font-variant:small-caps]">wang system programs</h1>
+        <p className="text-center text-white/80">
+        Complete your purchase, enter your email, and receive instant access to the program PDF.
+        </p>
 
-        <section className="mt-8 rounded-lg border border-white/10 bg-black/40 px-4 py-6 sm:px-6">
+        <section className="mt-3 rounded-lg border border-white/10 bg-black/40 px-4 py-2 sm:px-6">
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
             {PROGRAM_ITEMS.map((program) => (
               <Link

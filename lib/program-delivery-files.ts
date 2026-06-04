@@ -5,9 +5,12 @@ import path from "path";
  * Put deliverable files in `private/program-files/` at the repo root.
  * Default filename: `{slug}.pdf` (e.g. `wang-squat.pdf`).
  */
+
+
 const CUSTOM_FILENAME: Partial<Record<string, string>> = {
   "wang-squat": "Wang Squat Program.pdf",
-  "recomp-program": "Wang Squat Program.pdf",
+  "recomp": "Wang Squat Program.pdf",
+  "wang-deadlift":"Wang Deadlit Program.pdf",
 };
 
 export function getProgramDeliveryFilePath(slug: string): string {

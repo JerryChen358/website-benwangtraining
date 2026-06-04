@@ -1,4 +1,20 @@
+
 const CustomProgramsPage = () => {
+  const SHOW_PAGE = false;
+  if (!SHOW_PAGE) {
+    return (
+      <div className="min-h-screen flex items-center justify-center text-center px-6">
+        <div>
+          <h1 className="text-2xl font-semibold">Coming soon.</h1>
+          <p className="mt-2 text-white/70">
+            This section is currently in development.
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+
   const programs = [
     {
       title: "Type 1: Single Power Lift | $60 USD",
@@ -19,7 +35,7 @@ const CustomProgramsPage = () => {
       image: "/vlcsnap-2025-11-11-12h09m43s165.png",
     },
   ];
-
+  
   return (
     <div className="min-h-screen px-6 py-4 sm:py-6">
       {/* WIDEN container */}
