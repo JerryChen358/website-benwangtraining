@@ -57,7 +57,7 @@ const CoachingPage = () => {
 
             <p className="pt-4 text-sm leading-relaxed sm:text-base">
               Individual coaching is the most effective way to improve. With our expertise
-              in helping lifters, we provide the guidance and structure needed to help you
+              in helping lifters, we have the guidance and structure needed to help you
               achieve your goals.
             </p>
             
