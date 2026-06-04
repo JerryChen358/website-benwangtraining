@@ -38,19 +38,19 @@ const CoachingPage = () => {
             </h2>
 
             <div className="space-y-2">
-              <p className="rounded-lg bg-zinc-800 px-4 py-2 font-semibold">
+              <p className="text-sm sm:text-base rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
                 To increase powerlifting total
               </p>
-              <p className="rounded-lg bg-zinc-800 px-4 py-2 font-semibold">
+              <p className="text-sm sm:text-base rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
                 To build sport-specific strength and endurance
               </p>
-              <p className="rounded-lg bg-zinc-800 px-4 py-2 font-semibold">
+              <p className="text-sm sm:text-base rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
                 To optimise body composition through nutrition and training
               </p>
-              <p className="rounded-lg bg-zinc-800 px-4 py-2 font-semibold">
+              <p className="text-sm sm:text-base rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
                 To increase muscle mass
               </p>
-              <p className="rounded-lg bg-zinc-800 px-4 py-2 font-semibold">
+              <p className="text-sm sm:text-base rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
                 To achieve a "better" physique
               </p>
             </div>
