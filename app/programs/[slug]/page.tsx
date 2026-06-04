@@ -43,11 +43,11 @@ const ProgramDetailPage = async ({ params }: ProgramDetailPageProps) => {
           <LifterImageCarousel
             images={program.galleryImages}
             alt={program.title}
-            frameClassName="relative mx-auto aspect-square w-full max-w-md overflow-hidden rounded-lg border border-white/10 bg-white/5 md:w-1/2"
+            frameClassName="relative mx-auto w-full max-w-md overflow-hidden rounded-lg border border-white/10 bg-white/5 aspect-[16/10] sm:aspect-square md:w-1/2"
             sizes="(max-width: 768px) 100vw, 50vw"
           />
         ) : (
-          <div className="relative mx-auto aspect-square w-full max-w-md overflow-hidden rounded-lg border border-white/10 bg-white/5 md:w-1/2">
+          <div className="relative mx-auto w-full max-w-md overflow-hidden rounded-lg border border-white/10 bg-white/5 aspect-[16/10] sm:aspect-square md:w-1/2">
             <Image
               src={program.image}
               alt={program.title}
