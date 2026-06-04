@@ -9,7 +9,7 @@ const ProgramsPage = () => {
     <div className="min-h-screen px-6 py-4">
       <div className="mx-auto max-w-6xl">
         <h1 className="text-center mb-3 text-3xl sm:text-5xl font-['semibold'] [font-variant:small-caps]">wang system programs</h1>
-        <p className="text-center text-white/80">
+        <p className="text-center text-white/80 text-sm sm:text-base">
         Complete your purchase, enter your email, and receive instant access to the program PDF.
         </p>
 
