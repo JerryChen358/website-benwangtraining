@@ -1,6 +1,6 @@
 
 const CustomProgramsPage = () => {
-  const SHOW_PAGE = false;
+  const SHOW_PAGE = true;
   if (!SHOW_PAGE) {
     return (
       <div className="min-h-screen flex items-center justify-center text-center px-6">
@@ -17,22 +17,16 @@ const CustomProgramsPage = () => {
 
   const programs = [
     {
-      title: "Type 1: Single Power Lift | $60 USD",
+      title: "Powerlifting | $60+ USD",
       description:
-        "Squat, bench press, deadlift, or strict press. For anyone needing personalised programming for a specific lift. Anywhere from 6-12 weeks for one training cycle.",
+        "Personalised programming for full powerlifting totals or specific lifts (e.g. bench-only or squat/bench emphasis), with scope and pricing finalised during the consultation.",
       image: "/vlcsnap-2026-04-07-21h29m55s261.png",
     },
     {
-      title: "Type 2: Customized Program | $80 USD",
+      title: "Physique Development | $60+ USD",
       description:
-        "Designed for individuals with one specific goal; i.e., powerlifting total/sub-total, bodybuilding physique/size, athletic development, or other combinations. ",
-      image: "/images/program2.jpg",
-    },
-    {
-      title: "Type 3: Total Coaching | $110 USD",
-      description:
-        "",
-      image: "/vlcsnap-2025-11-11-12h09m43s165.png",
+        "A hypertrophy system for individuals looking to build muscle, improve body composition, or develop a more aesthetic physique. Training is fully individualized following a detailed consultation and is structured around effective hypertrophy principles, recovery management, and long-term progression.",
+      image: "/vlcsnap-2026-05-03-16h09m32s804.png",
     },
   ];
   
@@ -40,16 +34,19 @@ const CustomProgramsPage = () => {
     <div className="min-h-screen px-6 py-4 sm:py-6">
       {/* WIDEN container */}
       <div className="mx-auto max-w-5xl">
-        <h1 className="mb-4 text-3xl sm:text-5xl font-['semibold'] [font-variant:small-caps]">custom programs</h1>
-
+        <h1 className="mb-1 text-3xl sm:text-5xl text-center font-['semibold'] [font-variant:small-caps]">custom programs</h1>
+        <p className="text-center text-white/90">
+        Some trainees require a more tailored approach to meet their specific needs. 
+        </p>
+        <hr className="my-3 border-t-2 border-white/40" />
         {/* Intro */}
-        <div className="mt-6 space-y-4 text-white/90">
+        <div className="mt-2 justify-center space-y-4 text-white/90">
           <p>
-            Some trainees require a more tailored approach to meet their specific needs.
-            Regardless of the option you choose, we begin with a 15–60 minute video consultation to 
-            understand your goals, current training, and relevant background. Based on this, 
-            you’ll receive a fully customized training program, along with ongoing support to
-             answer questions and guide your progress. Programs are spreadsheets with modifiable cells for unlimited repeatability.
+          Following an initial consultation, you'll receive a fully customized training program built around your goals, 
+          training history, recovery capacity, and available equipment. Direct contact through WhatsApp is included to answer questions, 
+          provide guidance, and help you navigate challenges throughout the training process. <br/>
+          Programs are delivered as spreadsheets with modifiable cells, allowing for repeatability. 
+          The goal isn't to make you dependent on coaching; a tailored, well-designed program can continue driving progress with minimal adjustments over time.
           </p>
         
         </div>
@@ -79,15 +76,30 @@ const CustomProgramsPage = () => {
               </div>
 
               {/* Image */}
-              <div className="mx-auto w-full max-w-3xl">
-                <img
-                  src={program.image}
-                  alt={program.title}
-                  className="h-[280px] w-full rounded-2xl object-cover shadow-lg sm:h-[340px] md:h-[500px]"
-                />
+              <div className="mx-auto w-full max-w-lg">
+                <div className="scale-100 transform">
+                  <img
+                    src={program.image}
+                    alt={program.title}
+                    className="h-[200px] w-full rounded-2xl object-cover shadow-lg sm:h-[240px] md:h-[350px]"
+                  />
+                </div>
               </div>
             </div>
+            
           ))}
+          <div className="space-y-0">
+          <hr className="my-0 border-t-2 border-white/40" />
+          <img
+            src="/wang logo white on black.png"
+            alt="Wang Training Systems"
+            className="w-48 sm:w-64 md:w-80 h-auto mx-auto"
+          />
+
+          <p className="text-center text-3xl font-['semibold'] [font-variant:small-caps]">
+            Your genetics set the blueprint; we uncover your potential.
+          </p>
+        </div>
         </div>
       </div>
     </div>

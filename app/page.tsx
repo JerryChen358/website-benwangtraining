@@ -6,7 +6,7 @@ const MainPage = () => {
       <div className="mx-auto w-full max-w-6xl">
         <section className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <div className="max-w-3xl">
-            <h1 className="hidden sm:block text-3xl font-semibold [font-variant:small-caps] sm:text-4xl">Wang Training Systems</h1>
+            <h1 className="hidden sm:block text-3xl font-['semibold'] [font-variant:small-caps] sm:text-4xl">Wang Training Systems</h1>
             <p className="mt-0 sm:mt-2 text-base sm:text-lg font-serif text-white/100">
               We provide quality coaching, programming, exercise and nutrition advice.
             </p>

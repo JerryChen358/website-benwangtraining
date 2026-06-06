@@ -60,7 +60,7 @@ const CoachingPage = () => {
               in helping lifters, we have the guidance and structure needed to help you
               achieve your goals.
             </p>
-            
+            <hr className="my-3 border-t-2 border-white/40" />
             <div className="space-y-2 sm:space-y-6">
               <h2 className="pt-2 text-3xl font-['semibold'] [font-variant:small-caps]">
                 Think you'll be fine on your own?
@@ -89,7 +89,7 @@ const CoachingPage = () => {
 
             <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:text-base">
               <p className="text-sm leading-relaxed sm:text-base">
-              Complimentary 45-minute consultation where we break down where you are and where you want to be. Bring your training history and any information which may be relevant. We'll assess everything, take over, and build what actually works. 
+              Complimentary 1-hour consultation where we break down where you are and where you want to be. Bring your training history and any information which may be relevant. We'll assess everything, take over, and build what actually works. 
               </p>
               <p className="mt-3 text-sm leading-relaxed sm:text-base">
               We will work on creating an individually tailored training program, oftentimes incorporating our own programs.
@@ -103,7 +103,7 @@ const CoachingPage = () => {
             </ul>
 
             <a
-              href="https://calendly.com/wangtrainingsystems/consultation"
+              href="https://calendly.com/wangtrainingsystems/one-hour-consultation"
               target="_blank"
               rel="noreferrer"
               className={buttonClass}
