@@ -25,7 +25,7 @@ const CustomProgramsPage = () => {
     {
       title: "Physique Development | $60+ USD",
       description:
-        "A hypertrophy system for individuals looking to build muscle, improve body composition, or develop a more aesthetic physique. Training is fully individualized following a detailed consultation and is structured around effective hypertrophy principles, recovery management, and long-term progression.",
+        "A hypertrophy system for individuals looking to build muscle, improve body composition, or develop a more aesthetic physique. Nutrition support from a licensed dietitian (Ben) is available upon request and can be added to support physique goals. Scope and pricing adjust accordingly. ",
       image: "/vlcsnap-2026-05-03-16h09m32s804.png",
     },
   ];
