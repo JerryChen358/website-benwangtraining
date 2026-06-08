@@ -35,12 +35,12 @@ const CustomProgramsPage = () => {
       {/* WIDEN container */}
       <div className="mx-auto max-w-5xl">
         <h1 className="mb-1 text-3xl sm:text-5xl text-center font-['semibold'] [font-variant:small-caps]">custom programs</h1>
-        <p className="text-center text-white/90">
+        <p className="text-center text-white/90 text-sm sm:text-base">
         Some trainees require a more tailored approach to meet their specific needs. 
         </p>
         <hr className="my-3 border-t-2 border-white/40" />
         {/* Intro */}
-        <div className="mt-2 justify-center space-y-4 text-white/90">
+        <div className="mt-2 justify-center space-y-4 text-white/90 text-sm leading-relaxed sm:text-base">
           <p>
           Following an initial consultation, you'll receive a fully customized training program built around your goals, 
           training history, recovery capacity, and available equipment. Direct contact through WhatsApp is included to answer questions, 
@@ -70,7 +70,7 @@ const CustomProgramsPage = () => {
                 <h2 className="mb-3 text-2xl font-bold">
                   {program.title}
                 </h2>
-                <p className="text-white/90 leading-relaxed">
+                <p className="text-white/90 leading-relaxed text-sm sm:text-base">
                   {program.description}
                 </p>
               </div>
