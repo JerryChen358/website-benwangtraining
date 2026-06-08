@@ -95,10 +95,10 @@ const CoachingPage = () => {
               We will work on creating an individually tailored training program, oftentimes incorporating our own programs.
               </p>
               <p className="mt-3 text-sm leading-relaxed sm:text-base">
-              Ben Wang is a certified nutritionist and will handle any nutrition-related issues or questions directly. Every program also includes a structured nutrition component built around your goals and the requirements of your training.
+              Ben Wang is a certified nutritionist and will handle any nutrition-related issues or questions directly. Every program also includes a dedicated nutrition component built around your goals and the requirements of your training.
               </p>
               <p className="mt-3 text-sm leading-relaxed sm:text-base"> 
-              In addition to ongoing WhatsApp support, video call check-ins are available upon request for adjustments, feedback, and training decisions. 
+              In addition to ongoing WhatsApp support, check-ins through video call are recommended and available upon request.
               </p>
             </ul>
 
