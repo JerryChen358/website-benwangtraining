@@ -26,7 +26,7 @@ const CustomProgramsPage = () => {
       title: "Physique Development | $60+ USD",
       description:
         "A hypertrophy system for individuals looking to build muscle, improve body composition, or develop a more aesthetic physique. Nutrition support from a licensed dietitian (Ben) is available upon request and can be added to support physique goals. Scope and pricing adjust accordingly. ",
-      image: "/vlcsnap-2026-05-03-16h09m32s804.png",
+      image: "/ruitian 2.jpg",
     },
   ];
   
@@ -42,9 +42,7 @@ const CustomProgramsPage = () => {
         {/* Intro */}
         <div className="mt-2 justify-center space-y-4 text-white/90 text-sm leading-relaxed sm:text-base">
           <p>
-          Following an initial consultation, you'll receive a fully customized training program built around your goals, 
-          training history, recovery capacity, and available equipment. Direct contact through WhatsApp is included to answer questions, 
-          provide guidance, and help you navigate challenges throughout the training process. <br/>
+          Following an initial consultation, you'll receive a fully customized training program. Direct contact through WhatsApp is included. <br/>
           Programs are delivered as spreadsheets with modifiable cells, allowing for repeatability. 
           The goal isn't to make you dependent on coaching; a tailored, well-designed program can continue driving progress with minimal adjustments over time.
           </p>
