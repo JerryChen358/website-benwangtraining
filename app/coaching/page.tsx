@@ -33,7 +33,7 @@ const CoachingPage = () => {
         <article className="flex flex-col items-center text-center gap-3 sm:gap-6">
           <div className="w-full max-w-4xl space-y-2 px-3 sm:px-4 text-white/90">
 
-            <h2 className="w-full text-center text-xl leading-tight font-['semibold'] [font-variant:small-caps] sm:text-3xl">
+            <h2 className="w-full text-center text-2xl leading-tight font-['semibold'] [font-variant:small-caps] sm:text-3xl">
               why choose wang training?
             </h2>
 
@@ -84,7 +84,7 @@ const CoachingPage = () => {
 
           <div className="space-y-4 text-white/90 sm:w-1/2">
             <h2 className="text-2xl font-semibold [font-variant:small-caps]">
-              Coaching Package | $50 USD bi-weekly
+              Coaching Package | $60 USD bi-weekly
             </h2>
 
             <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:text-base">
@@ -98,7 +98,13 @@ const CoachingPage = () => {
               Ben Wang is a certified nutritionist and will handle any nutrition-related issues or questions directly. Every program also includes a dedicated nutrition component built around your goals and the requirements of your training.
               </p>
               <p className="mt-3 text-sm leading-relaxed sm:text-base"> 
-              In addition to ongoing WhatsApp support, check-ins through video call are recommended and available upon request.
+              In addition to ongoing WhatsApp support, check-ins through video call are recommended and available upon request. 
+              </p>
+              <p className="mt-3 text-sm font-semibold leading-relaxed sm:text-base"> 
+              Additional Client Deal 
+              </p>
+              <p className="mt-3 text-sm leading-relaxed sm:text-base"> 
+              For each additional client you refer, you will receive $15 USD off your total coaching payments, without exceeding your total coaching payments. 
               </p>
             </ul>
 
