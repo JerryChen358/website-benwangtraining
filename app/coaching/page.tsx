@@ -104,7 +104,7 @@ const CoachingPage = () => {
               Additional Client Deal 
               </p>
               <p className="mt-3 text-sm leading-relaxed sm:text-base"> 
-              For each additional client you refer, you will receive $15 USD off your total coaching payments, without exceeding your total coaching payments. 
+              For each additional client you refer, you will receive $15 USD off your total coaching payments. This does not exceed your total coaching payments, and excess referrals will generate $15 . 
               </p>
             </ul>
 
