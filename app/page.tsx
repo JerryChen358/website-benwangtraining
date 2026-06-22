@@ -25,7 +25,7 @@ const MainPage = () => {
       <div className="mx-auto mt-3 w-full max-w-6xl flex-1">
         <section className="relative flex w-full items-center justify-center overflow-hidden rounded-lg border border-white/10 bg-black md:h-[70vh] md:max-h-[70vh]">
           <video
-            className="h-[calc(100vh-160px)] w-full object-contain md:h-full"
+            className="w-full max-w-sm object-contain md:max-w-none md:h-full"
             autoPlay
             muted
             loop
