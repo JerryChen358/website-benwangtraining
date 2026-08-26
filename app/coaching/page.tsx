@@ -84,7 +84,7 @@ const CoachingPage = () => {
 
           <div className="space-y-4 text-white/90 sm:w-1/2">
             <h2 className="text-2xl font-semibold [font-variant:small-caps]">
-              Coaching Package | $60 USD bi-weekly
+              Coaching 
             </h2>
 
             <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:text-base">
@@ -100,12 +100,14 @@ const CoachingPage = () => {
               <p className="mt-3 text-sm leading-relaxed sm:text-base"> 
               In addition to ongoing WhatsApp support, check-ins through video call are recommended and available upon request. 
               </p>
+              {/*
               <p className="mt-3 text-sm font-semibold leading-relaxed sm:text-base"> 
               Additional Client Deal 
               </p>
               <p className="mt-3 text-sm leading-relaxed sm:text-base"> 
               For each additional client you refer, you will receive $15 USD off your total coaching payments. This does not exceed your total coaching payments, and excess referrals will generate $15 . 
               </p>
+              */}
             </ul>
 
             <a
