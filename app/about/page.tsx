@@ -1,25 +1,27 @@
 import Image from "next/image";
-
-/**
- * PSEUDOCODE FOR ABOUT PAGE:
- *
- * 1. Create a container with max-width for centered content
- * 2. Add a heading section with "About" / "Our Mission" title
- * 3. First image row (horizontal line):
- *    - One flex/grid row containing: Jerry.png, another.png
- *    - Optional third image: add another <div> with <Image src="/third.png" ... /> inside the same row
- *    - Use flex or grid (e.g. grid-cols-2 or grid-cols-3) so images sit on same horizontal line
- *    - Each image: Next.js Image, fill or fixed dimensions, object-cover, rounded border
- * 4. "Who is Ben Wang?" section: heading + body text in Times New Roman (font-times)
- * 5. "What will you get from us?" section: same structure
- * 6. To add the third picture: duplicate one of the image <div> blocks below, set src="/YourThirdImage.png", keep same classes
- */
+import { FaInstagram } from "react-icons/fa";
 
 const AboutPage = () => {
   return (
     <div className="min-h-screen px-6 py-6">
       <div className="mx-auto max-w-6xl">
-        <h1 className="mb-4 text-3xl sm:text-4xl font-['semibold'] [font-variant:small-caps]">ben wang, nasm-cpt</h1>
+        
+        <div className="mb-4 flex items-center gap-3">
+          <h1 className="text-3xl sm:text-4xl font-['semibold'] [font-variant:small-caps]">
+            ben wang, nasm-cpt
+          </h1>
+
+          <a
+            href="https://www.instagram.com/ben_wang59/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ben Wang Instagram"
+            className="text-white/70 transition hover:text-white"
+          >
+            <FaInstagram size={24} />
+          </a>
+        </div>
+
 
         <div className="mb-12 space-y-8">
           <p className="text-base text-white/90">
@@ -29,7 +31,6 @@ const AboutPage = () => {
           </p>
         </div>
 
-        {/* Single horizontal row: Jerry.png, another.png. Add a third by copying one div and setting src="/ThirdImage.png" */}
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
           <figure>
             <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-white/10 bg-black">
