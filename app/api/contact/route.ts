@@ -8,9 +8,10 @@ export async function POST(req: Request) {
     }
 
     const { name, email, subject, message } = await req.json();
+    const from = process.env.RESEND_FROM?.trim() || "Contact Form <contact@wangtraining.com>";
 
-    const { data, error } = await resend.emails.send({
-        from: "Contact Form <contact@wangtraining.com>",
+    const { error } = await resend.emails.send({
+        from,
         to: ["wangtrainingsystems@gmail.com"],
         subject: subject || "New Contact Form Message",
         html: `
@@ -27,7 +28,7 @@ export async function POST(req: Request) {
       }
   
       return Response.json({ success: true });
-    } catch (err) {
+    } catch {
       return Response.json({ error: "Invalid request" }, { status: 400 });
     }
   }
