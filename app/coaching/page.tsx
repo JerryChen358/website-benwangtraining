@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useState, useCallback } from "react";
 
@@ -55,7 +54,7 @@ const CoachingPage = () => {
               </p>
             </div>
 
-            <p className="pt-4 text-sm leading-relaxed sm:text-base">
+            <p className="mx-auto max-w-prose pt-4 text-sm leading-relaxed sm:text-base">
               Individual coaching is the most effective way to improve. With our expertise
               in helping lifters, we have the guidance and structure needed to help you
               achieve your goals.
@@ -82,23 +81,25 @@ const CoachingPage = () => {
         {/* Block 2: Coaching Package + Image */}
         <article className="flex flex-col gap-6 sm:flex-row sm:items-start">
 
-          <div className="space-y-4 text-white/90 sm:w-1/2">
+          <div className="w-full max-w-prose space-y-4 text-white/90 sm:w-1/2">
             <h2 className="text-2xl font-semibold [font-variant:small-caps]">
               Coaching 
             </h2>
 
-            <ul className="list-inside list-disc space-y-2 text-sm leading-relaxed sm:text-base">
-              <p className="text-sm leading-relaxed sm:text-base">
-              Complimentary 1-hour consultation where we break down where you are and where you want to be. Bring your training history and any information which may be relevant. We'll assess everything, take over, and build what actually works. 
+            <div className="space-y-3 text-sm leading-relaxed sm:text-base">
+              <p>
+              We recommend filling out the preliminary form below.
               </p>
-              <p className="mt-3 text-sm leading-relaxed sm:text-base">
-              We will work on creating an individually tailored training program, oftentimes incorporating our own programs.
+              <p>
+              This is a direct hour-long consultation. Bring your training history and any information which may be relevant.
+              We'll assess everything, take over, and have an individually tailored program ready in a few days.
+              We will immediately enumerate your immediate training sessions.
               </p>
-              <p className="mt-3 text-sm leading-relaxed sm:text-base">
+              <p>
               Ben Wang is a certified nutritionist and will handle any nutrition-related issues or questions directly. Every program also includes a dedicated nutrition component built around your goals and the requirements of your training.
               </p>
-              <p className="mt-3 text-sm leading-relaxed sm:text-base"> 
-              In addition to ongoing WhatsApp support, check-ins through video call are recommended and available upon request. 
+              <p>
+              In addition to ongoing WhatsApp support, check-ins through video call are recommended and available upon request.
               </p>
               {/*
               <p className="mt-3 text-sm font-semibold leading-relaxed sm:text-base"> 
@@ -108,7 +109,7 @@ const CoachingPage = () => {
               For each additional client you refer, you will receive $15 USD off your total coaching payments. This does not exceed your total coaching payments, and excess referrals will generate $15 . 
               </p>
               */}
-            </ul>
+            </div>
 
             <a
               href="https://calendly.com/wangtrainingsystems/one-hour-consultation"
