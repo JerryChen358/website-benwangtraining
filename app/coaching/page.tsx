@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState, useCallback } from "react";
+import CoachingForm from "./components/form";
 
 const buttonClass =
   "inline-flex items-center justify-center rounded bg-white px-6 py-2 text-sm font-medium text-black transition-colors hover:bg-white/90 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-black sm:text-base";
@@ -130,6 +131,16 @@ const CoachingPage = () => {
           </div>
 
         </article>
+
+        <section className="flex justify-center" aria-labelledby="coaching-form-heading">
+          <div className="w-full max-w-xl space-y-4">
+            <h2 id="coaching-form-heading" className="text-2xl font-semibold [font-variant:small-caps] text-white">
+              apply for coaching
+            </h2>
+            <CoachingForm />
+          </div>
+        </section>
+
         <div className="space-y-0">
           <img
             src="/wang logo white on black.png"
