@@ -26,11 +26,8 @@ const formSchema = z.object({
   ),
   gender: z.enum(["Male", "Female"]),
   goals: z.string().trim().min(20, "Tell us about your goals."),
-  company: z.string().trim().optional(),
-  website: z.string().trim().optional().refine(
-    (value) => !value || z.url().safeParse(value).success,
-    "Please enter a valid website URL."
-  ),
+  expectedServices: z.string().trim().optional(),
+  additional: z.string().trim().optional(),
 });
 
 type FormValues = z.infer<typeof formSchema>;
@@ -47,6 +44,8 @@ const CoachingForm = () => {
       age: "",
       gender: "Male",
       goals: "",
+      expectedServices: "",
+      additional: "",
     },
     resolver: zodResolver(formSchema),
   });
@@ -61,8 +60,7 @@ const CoachingForm = () => {
         `Weight: ${values.weight}`,
         `Age: ${values.age}`,
         `Gender: ${values.gender}`,
-        values.company ? `Company / gym: ${values.company}` : null,
-        values.website ? `Website: ${values.website}` : null,
+
       ]
         .filter(Boolean)
         .join("\n");
@@ -221,13 +219,29 @@ const CoachingForm = () => {
                 id="coaching-goals"
                 rows={5}
                 className="w-full text-sm resize-y rounded-md border border-white/20 bg-black px-3 py-2 text-white placeholder:text-white/50 focus:border-white/40 focus:outline-none focus:ring-2 focus:ring-white"
-                placeholder="Specificity helps. Include desired timeframe, training experience, and desired training frequency."
+                placeholder="Specificity helps. Include desired timeframe, training experience, and expected training frequency."
               />
               <FieldError>{fieldState.error?.message}</FieldError>
             </Field>
           )}
         />
-        
+        <Controller
+          control={form.control}
+          name="goals"
+          render={({ field, fieldState }) => (
+            <Field invalid={fieldState.invalid}>
+              <FieldLabel htmlFor="coaching-goals">How can we help you?</FieldLabel>
+              <textarea
+                {...field}
+                id="coaching-goals"
+                rows={2}
+                className="w-full text-sm resize-y rounded-md border border-white/20 bg-black px-3 py-2 text-white placeholder:text-white/50 focus:border-white/40 focus:outline-none focus:ring-2 focus:ring-white"
+                placeholder="What services do you expect from us?"
+              />
+              <FieldError>{fieldState.error?.message}</FieldError>
+            </Field>
+          )}
+        />
         <Controller
           control={form.control}
           name="goals"
@@ -237,8 +251,8 @@ const CoachingForm = () => {
               <textarea
                 {...field}
                 id="coaching-goals"
-                rows={3}
-                className="w-full resize-y rounded-md border border-white/20 bg-black px-3 py-2 text-white placeholder:text-white/50 focus:border-white/40 focus:outline-none focus:ring-2 focus:ring-white"
+                rows={2}
+                className="w-full text-sm resize-y rounded-md border border-white/20 bg-black px-3 py-2 text-white placeholder:text-white/50 focus:border-white/40 focus:outline-none focus:ring-2 focus:ring-white"
                 placeholder=""
               />
               <FieldError>{fieldState.error?.message}</FieldError>

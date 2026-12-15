@@ -95,21 +95,21 @@ const CoachingPage = () => {
               Coaching 
             </h2>
 
-            <div className="space-y-3 text-sm leading-relaxed font-['cambria'] sm:text-base">
+            <div className="space-y-3 text-sm leading-relaxed font-['cambria'] sm:text-lg">
               <p>
-              We recommend filling out the preliminary form below.
+              Fill out the preliminary form. This reduces unnecessary consultation time going over information that could be 
+              expressed in a form. After submission, we will contact you to arrange an hour-long online meeting. 
               </p>
               <p>
-              This is a direct hour-long consultation. Bring your training history and any information which may be relevant.
-              We'll assess everything, take over, and have an individually tailored program ready in a few days.
-              We will immediately enumerate your immediate training sessions.
-              
+              Still bring your training history and any information which may be relevant.
+              The core of our services is to provide an individually tailored program.
+              This will be ready in a few days following confirmation, so you can resume or begin training as soon as possible.              
               </p>
               <p>
-              Ben Wang is a certified nutritionist and will handle any nutrition-related issues or questions directly. Every program also includes a dedicated nutrition component built around your goals and the requirements of your training.
+              Ben Wang is a certified nutritionist and will handle any nutrition-related issues or questions. Every program also includes a dedicated nutrition component built around your goals and the requirements of your training.
               </p>
               <p>
-              In addition to ongoing WhatsApp support, check-ins through video call are recommended and available upon request.
+              In addition to ongoing WhatsApp support, periodic check-ins through video call are recommended and available upon request.
               </p>
               {/*
               <p className="mt-3 text-sm font-semibold leading-relaxed sm:text-base"> 
