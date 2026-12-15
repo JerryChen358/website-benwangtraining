@@ -21,8 +21,8 @@ const formSchema = z.object({
   height: z.string().trim().min(1, "Please state your height"),
   weight: z.string().trim().min(1,"Please state your body weight"),
   age: z.string().trim().regex(/^\d+$/, "Please enter a valid age").refine(
-    (value) => Number(value) >= 1 && Number(value) <= 120,
-    "Age must be between 1 and 120"
+    (value) => Number(value) >= 1 && Number(value) <= 100,
+    "Age must be between 1 and 100"
   ),
   gender: z.enum(["Male", "Female"]),
   goals: z.string().trim().min(20, "Tell us about your goals."),
@@ -47,8 +47,6 @@ const CoachingForm = () => {
       age: "",
       gender: "Male",
       goals: "",
-      company: "",
-      website: "",
     },
     resolver: zodResolver(formSchema),
   });
@@ -93,7 +91,7 @@ const CoachingForm = () => {
 
   return (
     <form
-      className="w-full max-w-xl rounded-lg border border-white/20 bg-black/30 p-6"
+      className="w-full max-w-xl rounded-lg border border-white/20 bg-black/30 px-6 pt-6 pb-2"
       onSubmit={form.handleSubmit(onSubmit)}
     >
       <FieldGroup>
@@ -115,7 +113,7 @@ const CoachingForm = () => {
             render={({ field, fieldState }) => (
               <Field invalid={fieldState.invalid}>
                 <FieldLabel htmlFor="coaching-last-name">Last Name</FieldLabel>
-                <Input {...field} id="coaching-last-name" placeholder="Doe" />
+                <Input {...field} id="coaching-last-name" placeholder="Wayne" />
                 <FieldError>{fieldState.error?.message}</FieldError>
               </Field>
             )}
@@ -197,7 +195,11 @@ const CoachingForm = () => {
                 <select
                   {...field}
                   id="coaching-gender"
-                  className="h-8 w-full min-w-0 rounded-lg border border-input bg-transparent px-2.5 text-sm text-white outline-none transition-colors focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20"
+                  className="h-8 w-full min-w-0 rounded-lg border border-input bg-transparent 
+                  px-2.5 text-sm text-white outline-none transition-colors focus-visible:border-ring 
+                  focus-visible:ring-3 focus-visible:ring-ring/50 disabled:pointer-events-none 
+                  disabled:cursor-not-allowed disabled:opacity-50 aria-invalid:border-destructive 
+                  aria-invalid:ring-3 aria-invalid:ring-destructive/20"
                 >
                   <option className="bg-black" value="Male">Male</option>
                   <option className="bg-black" value="Female">Female</option>
@@ -218,34 +220,27 @@ const CoachingForm = () => {
                 {...field}
                 id="coaching-goals"
                 rows={5}
-                className="w-full resize-y rounded-md border border-white/20 bg-black px-3 py-2 text-white placeholder:text-white/50 focus:border-white/40 focus:outline-none focus:ring-2 focus:ring-white"
-                placeholder="Specificity helps. Include timeframe, training experience, desired training frequency."
+                className="w-full text-sm resize-y rounded-md border border-white/20 bg-black px-3 py-2 text-white placeholder:text-white/50 focus:border-white/40 focus:outline-none focus:ring-2 focus:ring-white"
+                placeholder="Specificity helps. Include desired timeframe, training experience, and desired training frequency."
               />
               <FieldError>{fieldState.error?.message}</FieldError>
             </Field>
           )}
         />
-
+        
         <Controller
           control={form.control}
-          name="company"
+          name="goals"
           render={({ field, fieldState }) => (
             <Field invalid={fieldState.invalid}>
-              <FieldLabel htmlFor="coaching-company">Gym or organization (Optional)</FieldLabel>
-              <Input {...field} id="coaching-company" placeholder="Acme Strength Club" />
-              <FieldError>{fieldState.error?.message}</FieldError>
-            </Field>
-          )}
-        />
-
-        <Controller
-          control={form.control}
-          name="website"
-          render={({ field, fieldState }) => (
-            <Field invalid={fieldState.invalid}>
-              <FieldLabel htmlFor="coaching-website">Website (Optional)</FieldLabel>
-              <Input {...field} id="coaching-website" placeholder="https://example.com" type="url" />
-              <FieldDescription>Your website or a link to relevant training information.</FieldDescription>
+              <FieldLabel htmlFor="coaching-goals">Additional information</FieldLabel>
+              <textarea
+                {...field}
+                id="coaching-goals"
+                rows={3}
+                className="w-full resize-y rounded-md border border-white/20 bg-black px-3 py-2 text-white placeholder:text-white/50 focus:border-white/40 focus:outline-none focus:ring-2 focus:ring-white"
+                placeholder=""
+              />
               <FieldError>{fieldState.error?.message}</FieldError>
             </Field>
           )}
@@ -256,7 +251,6 @@ const CoachingForm = () => {
             {status === "sending" ? "Sending..." : "Submit Form"}
           </Button>
         </Field>
-
         {status === "success" && (
           <p className="text-sm text-emerald-400" role="status">Thanks! Your coaching inquiry has been sent.</p>
         )}
@@ -264,6 +258,7 @@ const CoachingForm = () => {
           <p className="text-sm text-red-400" role="alert">We could not send your inquiry. Please try again or email us directly.</p>
         )}
       </FieldGroup>
+      <p className="flex text-xs justify-center mt-4 text-white/75">We respond in 2 business days.</p>
     </form>
   );
 };

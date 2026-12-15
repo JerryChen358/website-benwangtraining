@@ -33,36 +33,37 @@ const CoachingPage = () => {
         <article className="flex flex-col items-center text-center gap-3 sm:gap-6">
           <div className="w-full max-w-4xl space-y-2 px-3 sm:px-4 text-white/90">
 
-            <h2 className="w-full text-center text-2xl leading-tight font-['semibold'] [font-variant:small-caps] sm:text-3xl">
+            <h2 className="w-full text-center text-2xl leading-tight font-['semibold'] font-[cambria] [font-variant:small-caps] sm:text-3xl">
               why choose wang training?
             </h2>
 
             <div className="space-y-2">
-              <p className="text-sm sm:text-base rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
+              <p className="text-sm rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
                 To increase powerlifting total
               </p>
-              <p className="text-sm sm:text-base rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
+              <p className="text-sm rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
                 To build sport-specific strength and endurance
               </p>
-              <p className="text-sm sm:text-base rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
+              <p className="text-sm rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
                 To optimise body composition through nutrition and training
               </p>
-              <p className="text-sm sm:text-base rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
+              <p className="text-sm rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
                 To increase muscle mass
               </p>
-              <p className="text-sm sm:text-base rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
+              <p className="text-sm rounded-lg bg-zinc-700 px-4 py-2 font-semibold">
                 To achieve a "better" physique
               </p>
             </div>
 
-            <p className="mx-auto max-w-prose pt-4 text-sm leading-relaxed sm:text-base">
+            <p className="mx-auto pt-2 py-2 text-sm leading-relaxed sm:text-lg font-['cambria']">
               Individual coaching is the most effective way to improve. With our expertise
               in helping lifters, we have the guidance and structure needed to help you
               achieve your goals.
             </p>
-            <hr className="my-3 border-t-2 border-white/40" />
+
+            <hr className="my-3 border-t-2 border-white/25 max-w-prose mx-auto" />
             <div className="space-y-2 sm:space-y-6">
-              <h2 className="pt-2 text-3xl font-['semibold'] [font-variant:small-caps]">
+              <h2 className="pt-2 text-3xl font-['semibold'] [font-variant:small-caps] font-[cambria]">
                 Think you'll be fine on your own?
               </h2>
 
@@ -78,16 +79,23 @@ const CoachingPage = () => {
             </div>
           </div>
         </article>
-
-        {/* Block 2: Coaching Package + Image */}
-        <article className="flex flex-col gap-6 sm:flex-row sm:items-start">
+        <section className="flex justify-center" aria-labelledby="coaching-form-heading">
+          <div className="w-full max-w-xl space-y-4">
+            <h2 id="coaching-form-heading" className="text-2xl font-semibold [font-variant:small-caps] text-white">
+              apply for coaching
+            </h2>
+            <CoachingForm />
+          </div>
+        </section>
+        {/* Block 3: Coaching Package + Image */}
+        <article className="flex flex-col gap-6 justify-center sm:flex-row sm:items-center">
 
           <div className="w-full max-w-prose space-y-4 text-white/90 sm:w-1/2">
             <h2 className="text-2xl font-semibold [font-variant:small-caps]">
               Coaching 
             </h2>
 
-            <div className="space-y-3 text-sm leading-relaxed sm:text-base">
+            <div className="space-y-3 text-sm leading-relaxed font-['cambria'] sm:text-base">
               <p>
               We recommend filling out the preliminary form below.
               </p>
@@ -95,6 +103,7 @@ const CoachingPage = () => {
               This is a direct hour-long consultation. Bring your training history and any information which may be relevant.
               We'll assess everything, take over, and have an individually tailored program ready in a few days.
               We will immediately enumerate your immediate training sessions.
+              
               </p>
               <p>
               Ben Wang is a certified nutritionist and will handle any nutrition-related issues or questions directly. Every program also includes a dedicated nutrition component built around your goals and the requirements of your training.
@@ -111,7 +120,8 @@ const CoachingPage = () => {
               </p>
               */}
             </div>
-
+            
+            {/*
             <a
               href="https://calendly.com/wangtrainingsystems/one-hour-consultation"
               target="_blank"
@@ -120,8 +130,10 @@ const CoachingPage = () => {
             >
               Book Consultation
             </a>
+            */}
           </div>
-
+          
+          {/*
           <div className="h-96 overflow-hidden rounded-2xl sm:w-2/5">
             <img
               src="/vlcsnap-2026-04-10-00h38m20s772.png"
@@ -129,17 +141,9 @@ const CoachingPage = () => {
               className="h-full w-full object-cover object-[50%_57%]"
             />
           </div>
-
+          */}
         </article>
 
-        <section className="flex justify-center" aria-labelledby="coaching-form-heading">
-          <div className="w-full max-w-xl space-y-4">
-            <h2 id="coaching-form-heading" className="text-2xl font-semibold [font-variant:small-caps] text-white">
-              apply for coaching
-            </h2>
-            <CoachingForm />
-          </div>
-        </section>
 
         <div className="space-y-0">
           <img
